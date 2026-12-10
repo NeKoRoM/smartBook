@@ -1,0 +1,140 @@
+package kotlinx.coroutines.flow;
+
+import com.google.android.gms.ads.RequestConfiguration;
+import kotlin.Metadata;
+import kotlin.ResultKt;
+import kotlin.Unit;
+import kotlin.coroutines.Continuation;
+import kotlin.coroutines.intrinsics.IntrinsicsKt;
+import kotlin.coroutines.jvm.internal.DebugMetadata;
+import kotlin.coroutines.jvm.internal.SuspendLambda;
+import kotlin.jvm.functions.Function0;
+import kotlin.jvm.functions.Function2;
+import kotlin.jvm.functions.Function3;
+import kotlin.jvm.functions.Function4;
+import kotlin.jvm.internal.InlineMarker;
+import kotlin.jvm.internal.SourceDebugExtension;
+import kotlinx.coroutines.flow.internal.CombineKt;
+
+/* JADX INFO: renamed from: kotlinx.coroutines.flow.FlowKt__ZipKt$combineTransform$$inlined$combineTransformUnsafe$FlowKt__ZipKt$1 */
+/* JADX INFO: loaded from: classes6.dex */
+@Metadata(m150670d1 = {"\u0000\u000e\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\u0010\u0000\u001a\u00020\u0001\"\u0004\b\u0000\u0010\u0002*\b\u0012\u0004\u0012\u0002H\u00020\u0003H\n¨\u0006\u0004"}, m150671d2 = {"<anonymous>", "", "R", "Lkotlinx/coroutines/flow/FlowCollector;", "kotlinx/coroutines/flow/FlowKt__ZipKt$combineTransformUnsafe$1"}, m150672k = 3, m150673mv = {2, 0, 0}, m150675xi = 48)
+@DebugMetadata(m151440c = "kotlinx.coroutines.flow.FlowKt__ZipKt$combineTransform$$inlined$combineTransformUnsafe$FlowKt__ZipKt$1", m151441f = "Zip.kt", m151442l = {269}, m151443m = "invokeSuspend")
+public final class C25196xd7c321e6 extends SuspendLambda implements Function2<FlowCollector<Object>, Continuation<? super Unit>, Object> {
+
+    /* JADX INFO: renamed from: l */
+    int f181899l;
+
+    /* JADX INFO: renamed from: m */
+    private /* synthetic */ Object f181900m;
+
+    /* JADX INFO: renamed from: n */
+    final /* synthetic */ Flow[] f181901n;
+
+    /* JADX INFO: renamed from: o */
+    final /* synthetic */ Function4 f181902o;
+
+    /* JADX INFO: renamed from: kotlinx.coroutines.flow.FlowKt__ZipKt$combineTransform$$inlined$combineTransformUnsafe$FlowKt__ZipKt$1$1, reason: invalid class name */
+    /* JADX INFO: loaded from: classes14.dex */
+    @Metadata(m150670d1 = {"\u0000\u0016\n\u0000\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0011\n\u0000\u0010\u0000\u001a\u00020\u0001\"\u0004\b\u0000\u0010\u0002\"\u0006\b\u0001\u0010\u0003\u0018\u0001*\b\u0012\u0004\u0012\u0002H\u00020\u00042\f\u0010\u0005\u001a\b\u0012\u0004\u0012\u0002H\u00030\u0006H\n¨\u0006\u0007"}, m150671d2 = {"<anonymous>", "", "R", RequestConfiguration.MAX_AD_CONTENT_RATING_T, "Lkotlinx/coroutines/flow/FlowCollector;", "it", "", "kotlinx/coroutines/flow/FlowKt__ZipKt$combineTransformUnsafe$1$1"}, m150672k = 3, m150673mv = {2, 0, 0}, m150675xi = 48)
+    @DebugMetadata(m151440c = "kotlinx.coroutines.flow.FlowKt__ZipKt$combineTransform$$inlined$combineTransformUnsafe$FlowKt__ZipKt$1$1", m151441f = "Zip.kt", m151442l = {270}, m151443m = "invokeSuspend")
+    @SourceDebugExtension
+    public static final class AnonymousClass1 extends SuspendLambda implements Function3<FlowCollector<Object>, Object[], Continuation<? super Unit>, Object> {
+
+        /* JADX INFO: renamed from: l */
+        int f181903l;
+
+        /* JADX INFO: renamed from: m */
+        private /* synthetic */ Object f181904m;
+
+        /* JADX INFO: renamed from: n */
+        /* synthetic */ Object f181905n;
+
+        /* JADX INFO: renamed from: o */
+        final /* synthetic */ Function4 f181906o;
+
+        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+        public AnonymousClass1(Continuation continuation, Function4 function4) {
+            super(3, continuation);
+            this.f181906o = function4;
+        }
+
+        @Override // kotlin.jvm.functions.Function3
+        /* JADX INFO: renamed from: g, reason: merged with bridge method [inline-methods] */
+        public final Object invoke(FlowCollector flowCollector, Object[] objArr, Continuation continuation) {
+            AnonymousClass1 anonymousClass1 = new AnonymousClass1(continuation, this.f181906o);
+            anonymousClass1.f181904m = flowCollector;
+            anonymousClass1.f181905n = objArr;
+            return anonymousClass1.invokeSuspend(Unit.f175455a);
+        }
+
+        @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+        public final Object invokeSuspend(Object obj) {
+            Object objF = IntrinsicsKt.m151432f();
+            int i3 = this.f181903l;
+            if (i3 == 0) {
+                ResultKt.m150695b(obj);
+                FlowCollector flowCollector = (FlowCollector) this.f181904m;
+                Object[] objArr = (Object[]) this.f181905n;
+                Function4 function4 = this.f181906o;
+                Object obj2 = objArr[0];
+                Object obj3 = objArr[1];
+                this.f181903l = 1;
+                InlineMarker.m151732c(6);
+                Object objMo2346z = function4.mo2346z(flowCollector, obj2, obj3, this);
+                InlineMarker.m151732c(7);
+                if (objMo2346z == objF) {
+                    return objF;
+                }
+            } else {
+                if (i3 != 1) {
+                    throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+                }
+                ResultKt.m150695b(obj);
+            }
+            return Unit.f175455a;
+        }
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C25196xd7c321e6(Flow[] flowArr, Continuation continuation, Function4 function4) {
+        super(2, continuation);
+        this.f181901n = flowArr;
+        this.f181902o = function4;
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Continuation create(Object obj, Continuation continuation) {
+        C25196xd7c321e6 c25196xd7c321e6 = new C25196xd7c321e6(this.f181901n, continuation, this.f181902o);
+        c25196xd7c321e6.f181900m = obj;
+        return c25196xd7c321e6;
+    }
+
+    @Override // kotlin.jvm.functions.Function2
+    public final Object invoke(FlowCollector flowCollector, Continuation continuation) {
+        return ((C25196xd7c321e6) create(flowCollector, continuation)).invokeSuspend(Unit.f175455a);
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Object invokeSuspend(Object obj) {
+        Object objF = IntrinsicsKt.m151432f();
+        int i3 = this.f181899l;
+        if (i3 == 0) {
+            ResultKt.m150695b(obj);
+            FlowCollector flowCollector = (FlowCollector) this.f181900m;
+            Flow[] flowArr = this.f181901n;
+            Function0 function0M159216f = FlowKt__ZipKt.m159216f();
+            AnonymousClass1 anonymousClass1 = new AnonymousClass1(null, this.f181902o);
+            this.f181899l = 1;
+            if (CombineKt.m159340a(flowCollector, flowArr, function0M159216f, anonymousClass1, this) == objF) {
+                return objF;
+            }
+        } else {
+            if (i3 != 1) {
+                throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+            }
+            ResultKt.m150695b(obj);
+        }
+        return Unit.f175455a;
+    }
+}

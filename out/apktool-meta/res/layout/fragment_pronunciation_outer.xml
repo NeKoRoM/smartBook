@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardBackgroundColor="@color/dialog_background" app:contentPaddingBottom="16.0dp" app:contentPaddingTop="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.fragment.app.FragmentContainerView android:name="com.kursx.smartbook.settings.pronunciation.PronunciationFragment" android:id="@id/pronunciation_fragment" android:layout_width="match_parent" android:layout_height="match_parent" style="@style/recycler_view_with_scrolls" />
+</com.google.android.material.card.MaterialCardView>

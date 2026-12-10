@@ -1,0 +1,18 @@
+package com.yandex.mobile.ads.impl;
+
+import android.content.Context;
+import kotlin.jvm.internal.Intrinsics;
+import org.jetbrains.annotations.NotNull;
+
+/* JADX INFO: loaded from: classes14.dex */
+public final class en1 implements l01 {
+    @Override // com.yandex.mobile.ads.impl.l01
+    @NotNull
+    /* JADX INFO: renamed from: a */
+    public final k01 mo134618a(@NotNull Context context, @NotNull C21976l7 adResponse, @NotNull C21645g3 adConfiguration) {
+        Intrinsics.m151744j(context, "context");
+        Intrinsics.m151744j(adConfiguration, "adConfiguration");
+        Intrinsics.m151744j(adResponse, "adResponse");
+        return new k01(context, adConfiguration, adResponse);
+    }
+}

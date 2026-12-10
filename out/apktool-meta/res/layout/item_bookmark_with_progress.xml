@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.kursx.smartbook.shared.view.SwipeLayout android:id="@id/bookmark_item_swipe" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/bookmark_item_delete" android:background="@android:color/transparent" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@string/delete" app:srcCompat="@drawable/ic_delete" />
+        <RelativeLayout android:id="@id/bookmark_item_card" android:padding="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.github.lzyzsd.circleprogress.DonutProgress android:id="@id/bookmark_item_donut_progress" android:layout_width="65.0dp" android:layout_height="65.0dp" android:layout_alignParentRight="true" android:layout_alignParentEnd="true" app:donut_finished_color="@color/theme_color" app:donut_finished_stroke_width="5.0dp" app:donut_text_color="@color/theme_color" app:donut_text_size="15.0sp" app:donut_unfinished_color="@color/light_grey" app:donut_unfinished_stroke_width="5.0dp" />
+            <TextView android:id="@id/bookmark_item_ru_name" android:layout_width="match_parent" android:layout_toLeftOf="@id/bookmark_item_donut_progress" android:layout_toStartOf="@id/bookmark_item_donut_progress" style="@style/large_text_style" />
+            <TextView android:textColor="@color/gray_text_color" android:id="@id/bookmark_item_en_name" android:layout_width="match_parent" android:layout_marginTop="0.0dp" android:layout_marginBottom="0.0dp" android:layout_toLeftOf="@id/bookmark_item_donut_progress" android:layout_below="@id/bookmark_item_ru_name" android:layout_toStartOf="@id/bookmark_item_donut_progress" style="@style/small_text_style" />
+            <TextView android:id="@id/bookmark_item_author" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_marginTop="0.0dp" android:layout_marginBottom="0.0dp" android:layout_toLeftOf="@id/bookmark_item_donut_progress" android:layout_below="@id/bookmark_item_en_name" android:layout_toStartOf="@id/bookmark_item_donut_progress" style="@style/medium_text_style" />
+            <View android:layout_marginLeft="5.0dp" android:layout_marginRight="5.0dp" android:layout_toLeftOf="@id/bookmark_item_donut_progress" android:layout_below="@id/bookmark_item_author" android:layout_toStartOf="@id/bookmark_item_donut_progress" style="@style/line0_5" />
+        </RelativeLayout>
+    </com.kursx.smartbook.shared.view.SwipeLayout>
+</RelativeLayout>

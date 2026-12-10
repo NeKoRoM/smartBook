@@ -1,0 +1,18 @@
+package kotlinx.p402io;
+
+import java.lang.annotation.Documented;
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
+import kotlin.Metadata;
+import kotlin.RequiresOptIn;
+import kotlin.annotation.MustBeDocumented;
+
+/* JADX INFO: loaded from: classes.dex */
+@MustBeDocumented
+@Metadata(m150670d1 = {"\u0000\n\n\u0002\u0018\u0002\n\u0002\u0010\u001b\n\u0000\b\u0087\u0002\u0018\u00002\u00020\u0001B\u0000¨\u0006\u0002"}, m150671d2 = {"Lkotlinx/io/InternalIoApi;", "", "kotlinx-io-core"}, m150672k = 1, m150673mv = {2, 0, 0}, m150675xi = 48)
+@RequiresOptIn
+@Documented
+@Retention(RetentionPolicy.CLASS)
+@kotlin.annotation.Retention
+public @interface InternalIoApi {
+}

@@ -1,0 +1,18 @@
+package kotlinx.coroutines.channels;
+
+import kotlin.Metadata;
+import kotlinx.coroutines.CoroutineScope;
+import kotlinx.coroutines.ObsoleteCoroutinesApi;
+
+/* JADX INFO: loaded from: classes11.dex */
+@ObsoleteCoroutinesApi
+@Metadata(m150670d1 = {"\u0000\u0016\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\bg\u0018\u0000*\u0004\b\u0000\u0010\u00012\u00020\u00022\b\u0012\u0004\u0012\u00028\u00000\u0003R\u001a\u0010\u0007\u001a\b\u0012\u0004\u0012\u00028\u00000\u00048&X¦\u0004¢\u0006\u0006\u001a\u0004\b\u0005\u0010\u0006¨\u0006\b"}, m150671d2 = {"Lkotlinx/coroutines/channels/ActorScope;", "E", "Lkotlinx/coroutines/CoroutineScope;", "Lkotlinx/coroutines/channels/ReceiveChannel;", "Lkotlinx/coroutines/channels/Channel;", "y", "()Lkotlinx/coroutines/channels/Channel;", "channel", "kotlinx-coroutines-core"}, m150672k = 1, m150673mv = {2, 0, 0}, m150675xi = 48)
+public interface ActorScope<E> extends CoroutineScope, ReceiveChannel<E> {
+
+    @Metadata(m150672k = 3, m150673mv = {2, 0, 0}, m150675xi = 48)
+    public static final class DefaultImpls {
+    }
+
+    /* JADX INFO: renamed from: y */
+    Channel m158687y();
+}

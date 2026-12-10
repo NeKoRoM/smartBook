@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.kursx.smartbook.shared.view.SwipeBackLayout android:id="@id/bottom_activity_root" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <FrameLayout android:id="@id/bottom_activity_empty_space" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/activity_word_background" />
+        <LinearLayout android:id="@id/activity_word_background" android:layout_marginBottom="-80.0dp" android:layout_above="@id/activity_word_buttons" style="@style/bottom_layout">
+            <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="16.0dp">
+                <include layout="@layout/close_dialog" />
+            </FrameLayout>
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@id/update_speaker" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginLeft="16.0dp" android:layout_alignTop="@id/update_word_edit" android:layout_alignBottom="@id/update_word_edit" android:layout_marginStart="16.0dp" app:srcCompat="@drawable/ic_speaker_filled" />
+                <Button android:id="@id/update_translate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="16.0dp" android:text="@string/translate" android:layout_alignTop="@id/update_word_edit" android:layout_alignBottom="@id/update_word_edit" android:layout_alignParentRight="true" android:layout_marginEnd="16.0dp" android:layout_alignParentEnd="true" style="@style/blue_button" />
+                <EditText android:textStyle="bold" android:textColor="@color/theme_color" android:id="@id/update_word_edit" android:layout_marginLeft="8.0dp" android:layout_marginRight="11.0dp" android:layout_toLeftOf="@id/update_translate" android:layout_toRightOf="@id/update_speaker" android:layout_marginStart="8.0dp" android:layout_marginEnd="11.0dp" android:layout_toStartOf="@id/update_translate" android:layout_toEndOf="@id/update_speaker" style="@style/edit_text" />
+                <TextView android:textColor="@color/gray_text_color" android:id="@id/update_word_transcription" android:visibility="gone" android:layout_marginLeft="16.0dp" android:layout_marginRight="16.0dp" android:layout_toRightOf="@id/update_speaker" android:layout_below="@id/update_word_edit" android:layout_alignParentRight="true" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" android:layout_toEndOf="@id/update_speaker" android:layout_alignParentEnd="true" style="@style/medium_text_style" />
+            </RelativeLayout>
+            <View android:layout_marginLeft="16.0dp" android:layout_marginTop="12.0dp" android:layout_marginRight="16.0dp" android:layout_marginBottom="8.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" style="@style/line0_5" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.kursx.smartbook.shared.view.DropDown android:id="@id/update_lang_spinner" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginRight="4.0dp" android:layout_weight="1.0" android:layout_marginStart="16.0dp" android:layout_marginEnd="4.0dp" app:name="@string/language" />
+                <com.kursx.smartbook.shared.view.DropDown android:id="@id/update_spinner" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:layout_marginRight="16.0dp" android:layout_weight="1.0" android:layout_marginStart="4.0dp" android:layout_marginEnd="16.0dp" app:name="@string/type_of_text" />
+            </LinearLayout>
+            <View android:layout_marginLeft="16.0dp" android:layout_marginTop="16.0dp" android:layout_marginRight="16.0dp" android:layout_marginBottom="12.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" style="@style/line0_5" />
+            <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <Button android:id="@id/update_add_button" android:layout_width="wrap_content" android:layout_marginLeft="16.0dp" android:text="@string/add_translation" android:layout_marginStart="16.0dp" style="@style/blue_button" />
+                <CheckBox android:layout_gravity="end|center" android:id="@id/all_check_box" android:paddingTop="12.0dp" android:paddingBottom="12.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingEnd="16.0dp" />
+            </FrameLayout>
+            <androidx.recyclerview.widget.RecyclerView android:scrollbarAlwaysDrawVerticalTrack="true" android:orientation="vertical" android:id="@id/update_translations_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="8.0dp" android:layout_marginRight="16.0dp" android:layout_marginBottom="84.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/activity_word_buttons" android:paddingLeft="8.0dp" android:paddingRight="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <Button android:id="@id/update_delete_button" android:layout_margin="8.0dp" android:text="@string/delete" android:layout_weight="1.0" style="@style/blue_button" />
+            <Button android:id="@id/update_save_button" android:layout_margin="8.0dp" android:text="@string/save" android:layout_weight="1.0" style="@style/blue_button" />
+        </LinearLayout>
+    </RelativeLayout>
+</com.kursx.smartbook.shared.view.SwipeBackLayout>

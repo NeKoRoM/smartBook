@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ViewAnimator android:id="@id/rootContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:measureAllChildren="false" android:inAnimation="@anim/fade_in" android:outAnimation="@anim/fade_out" android:transitionName="@string/ym_transition_name"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/contentLinear" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ru.yoomoney.sdk.kassa.payments.ui.DialogTopBar android:id="@id/topBar" android:background="@drawable/ym_bottom_sheet_dialog_rounded_top_corners" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <ru.yoomoney.sdk.kassa.payments.ui.CheckoutTextInputView android:id="@id/searchInputView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/ym_space_s" app:hint="@string/ym_bank_list_sbp_search_hint" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/banksRecyclerView" android:layout_width="match_parent" android:layout_height="match_parent" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/topBar" />
+    </LinearLayout>
+    <ru.yoomoney.sdk.kassa.payments.ui.view.LoadingView android:layout_gravity="center" android:id="@id/loadingView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/ym_bottomDialog_maxHeight" />
+    <ru.yoomoney.sdk.kassa.payments.ui.view.ErrorView android:id="@id/errorView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/ym_bottomDialog_maxHeight" app:ym_error_button_text="@string/ym_retry" />
+</ViewAnimator>

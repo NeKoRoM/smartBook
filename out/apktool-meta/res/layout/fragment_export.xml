@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="match_parent" app:cardBackgroundColor="@color/dialog_background" app:contentPadding="12.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="@color/strong_gray_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dictionary_selection" style="@style/text_view" />
+            <ImageView android:id="@id/back" android:background="@drawable/selector_close" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginLeft="4.0dp" android:layout_marginRight="4.0dp" android:layout_marginBottom="8.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/synchronization_radio" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+            <LinearLayout android:orientation="vertical" android:id="@id/reword_layout" android:background="@drawable/selector_export" android:paddingLeft="12.0dp" android:paddingTop="4.0dp" android:paddingRight="12.0dp" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <ImageView android:layout_gravity="center_vertical" android:layout_width="28.0dp" android:layout_height="28.0dp" android:layout_marginRight="12.0dp" app:srcCompat="@drawable/ic_reword_filled" />
+                    <androidx.appcompat.widget.AppCompatRadioButton android:textStyle="bold" android:id="@id/reword" android:text="@string/reword_synch" style="@style/radio_button" />
+                </LinearLayout>
+                <androidx.appcompat.widget.SwitchCompat android:textColor="@color/gray_text_color" android:id="@id/reword_colors" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_marginTop="24.0dp" android:layout_marginRight="12.0dp" android:text="@string/highlighting_reword" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/anki_layout" android:background="@drawable/selector_export" android:paddingLeft="12.0dp" android:paddingTop="4.0dp" android:paddingRight="12.0dp" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <ImageView android:layout_gravity="center_vertical" android:layout_width="28.0dp" android:layout_height="28.0dp" android:layout_marginRight="12.0dp" app:srcCompat="@drawable/ic_anki" />
+                    <androidx.appcompat.widget.AppCompatRadioButton android:textStyle="bold" android:id="@id/anki" android:text="@string/anki_synch" style="@style/radio_button" />
+                </LinearLayout>
+                <com.kursx.smartbook.shared.view.DropDown android:id="@id/deck" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" app:name="@string/deck" />
+                <com.kursx.smartbook.shared.view.DropDown android:id="@id/model" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" app:name="@string/type" />
+                <androidx.fragment.app.FragmentContainerView android:id="@id/anki_fragment" android:tag="anki" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/sd_layout" android:background="@drawable/selector_export" android:paddingLeft="12.0dp" android:paddingTop="4.0dp" android:paddingRight="12.0dp" android:paddingBottom="4.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <ImageView android:layout_gravity="center_vertical" android:layout_width="28.0dp" android:layout_height="28.0dp" android:layout_marginRight="12.0dp" app:srcCompat="@mipmap/ic_sd" />
+                    <androidx.appcompat.widget.AppCompatRadioButton android:textStyle="bold" android:id="@id/smart_dictionary" android:text="@string/sd_synch" style="@style/radio_button" />
+                </LinearLayout>
+                <androidx.appcompat.widget.SwitchCompat android:textColor="@color/gray_text_color" android:id="@id/smart_dictionary_selection" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:layout_marginRight="4.0dp" android:text="@string/smart_dictionary_words" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/sb_layout" android:background="@drawable/selector_export" android:paddingLeft="12.0dp" android:paddingTop="4.0dp" android:paddingRight="12.0dp" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <ImageView android:layout_gravity="center_vertical" android:layout_width="28.0dp" android:layout_height="28.0dp" android:layout_marginRight="12.0dp" app:srcCompat="@drawable/ic_launcher" />
+                    <androidx.appcompat.widget.AppCompatRadioButton android:textStyle="bold" android:id="@id/smart_book" android:text="@string/sb_synch" style="@style/radio_button" />
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/export_radio" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp">
+                    <Button android:textSize="16.0sp" android:id="@id/sd_synchronization" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" style="@style/empty_button" />
+                    <Button android:textSize="16.0sp" android:id="@id/reword_export" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:text="@string/export_to_reword" style="@style/empty_button" />
+                    <Button android:textSize="16.0sp" android:id="@id/anki_export" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:text="@string/export_to_anki" style="@style/empty_button" />
+                    <Button android:textSize="16.0sp" android:id="@id/txt" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:text="@string/export_to_txt_file" style="@style/empty_button" />
+                    <Button android:textSize="16.0sp" android:id="@id/csv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:text="@string/export_to_csv_file" style="@style/empty_button" />
+                    <Button android:textSize="16.0sp" android:id="@id/memrize" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:text="@string/export_to_memrize" style="@style/empty_button" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

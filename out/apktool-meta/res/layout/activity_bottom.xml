@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.kursx.smartbook.shared.view.SwipeBackLayout android:id="@id/bottom_activity_root" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <FrameLayout android:id="@id/bottom_activity_empty_space" android:paddingTop="4.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/bottom_activity_layout" />
+        <LinearLayout android:orientation="vertical" android:id="@id/bottom_activity_layout" android:paddingLeft="4.0dp" android:paddingTop="4.0dp" android:paddingRight="4.0dp" android:paddingBottom="20.0dp" android:layout_marginBottom="-16.0dp" android:layout_alignParentBottom="true" style="@style/bottom_layout" />
+        <androidx.fragment.app.FragmentContainerView android:id="@id/fragment_container" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </RelativeLayout>
+</com.kursx.smartbook.shared.view.SwipeBackLayout>

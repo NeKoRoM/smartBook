@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/yandex_variant_root" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/translation_sub_item_word" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dp" android:textIsSelectable="true" android:layout_marginStart="30.0dp" style="@style/small_text_style" />
+    <TextView android:textColor="@color/gray" android:id="@id/translation_sub_item_syn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="40.0dp" android:textIsSelectable="true" android:layout_marginStart="40.0dp" style="@style/small_text_style" />
+    <View android:id="@id/translation_line" android:layout_marginLeft="20.0dp" android:layout_marginTop="5.0dp" android:layout_marginStart="20.0dp" style="@style/line0_5" />
+</LinearLayout>

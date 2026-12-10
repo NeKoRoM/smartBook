@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_menu_zoom" android:id="@id/action_zoom" android:title="@string/expand" app:showAsAction="never" />
+    <item android:id="@id/action_quick_settings" android:title="@string/quick_settings" app:showAsAction="never" />
+    <item android:id="@id/action_book_settings" android:title="@string/book_settings" app:showAsAction="never" />
+    <item android:id="@id/action_search" android:title="@string/search" app:showAsAction="never" />
+    <item android:id="@id/action_copy" android:title="@string/copy_text" app:showAsAction="withText" />
+    <item android:icon="@drawable/ic_question_grey" android:id="@id/action_help" android:title="@string/help" app:showAsAction="never" />
+</menu>

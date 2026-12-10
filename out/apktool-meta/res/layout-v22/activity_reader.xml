@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/reader_root" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/reader_coordinator" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/reader_footer">
+        <com.google.android.material.appbar.AppBarLayout android:theme="@style/ReaderActionBar" android:id="@id/appbar" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" app:elevation="0.0dp">
+            <View style="@style/line0_5" />
+            <androidx.appcompat.widget.Toolbar android:id="@id/reader_toolbar" android:layout_width="match_parent" android:layout_height="@dimen/toolbar_height" app:layout_behavior="@string/appbar_scrolling_view_behavior" app:layout_collapseMode="pin" app:layout_scrollFlags="scroll|enterAlways">
+                <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="match_parent">
+                        <TextView android:id="@id/title" style="@style/title_style" />
+                        <TextView android:id="@id/sub_title" style="@style/sub_title" />
+                    </LinearLayout>
+                    <com.kursx.smartbook.shared.view.LastTranslationLanguagesView android:layout_gravity="end" android:orientation="horizontal" android:id="@id/previous_translation_languages" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </FrameLayout>
+            </androidx.appcompat.widget.Toolbar>
+            <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <View android:layout_gravity="center_vertical" style="@style/line0_5" />
+                <View android:layout_gravity="center_vertical" android:id="@id/progress_line" android:visibility="invisible" android:layout_width="0.0dp" android:layout_height="1.0dp" android:alpha="0.4" />
+            </FrameLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/pages_host_top" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </com.google.android.material.appbar.AppBarLayout>
+        <androidx.cardview.widget.CardView android:id="@id/reader_hint" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="45.0dp" app:cardCornerRadius="10.0dp" app:cardElevation="2.0dp" app:cardUseCompatPadding="true" app:contentPadding="8.0dp" style="@style/card_view">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textColor="@color/strong_gray_text_color" android:id="@id/reader_hint_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/reader_hint" style="@style/small_text_style" />
+                <TextView android:textColor="@color/theme_color" android:gravity="end" android:paddingLeft="4.0dp" android:paddingRight="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/close" style="@style/small_text_style" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/reader_pager" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/reader_recycler" />
+        <androidx.fragment.app.FragmentContainerView android:id="@id/fragment_back" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginTop="50.0dp" android:layout_marginRight="8.0dp" style="@style/elevation4" />
+        <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton android:theme="@style/AppThemeMaterial" android:layout_gravity="end|bottom" android:id="@id/reader_translate" android:visibility="invisible" android:layout_width="60.0dp" android:layout_height="60.0dp" android:layout_marginLeft="16.0dp" android:layout_marginRight="16.0dp" android:contentDescription="@string/translate" android:layout_marginHorizontal="16.0dp" app:elevation="2.0dp" app:iconSize="36.0dp" app:layout_anchor="@id/reader_bottom_translation_container" app:layout_anchorGravity="end|bottom" app:layout_behavior="com.kursx.smartbook.translation.FloatingButtonBehavior" app:srcCompat="@drawable/ic_translate" />
+        <RelativeLayout android:id="@id/reader_top_translation_background_layout" android:background="@color/white" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+            <RelativeLayout android:id="@id/reader_top_translation_container" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <include layout="@layout/layout_top_translation" />
+            </RelativeLayout>
+        </RelativeLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/reader_bottom_translation_container" android:background="@color/white" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" app:behavior_hideable="true" app:layout_behavior="@string/bottom_sheet_behavior">
+            <include layout="@layout/layout_bottom_translation" />
+        </LinearLayout>
+        <com.airbnb.lottie.LottieAnimationView android:layout_gravity="center|bottom" android:id="@id/bottom_sheet_swipe" android:layout_width="128.0dp" android:layout_height="128.0dp" android:layout_marginBottom="48.0dp" android:alpha="0.9" android:scaleX="5.0" android:scaleY="5.0" app:lottie_loop="true" app:lottie_rawRes="@raw/swipe_up" />
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/reader_footer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" style="@style/elevation10">
+        <LinearLayout android:orientation="vertical" android:id="@id/pages_host_bottom" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <include layout="@layout/view_ad" />
+    </LinearLayout>
+    <androidx.fragment.app.FragmentContainerView android:id="@id/fragment_container" android:layout_width="match_parent" android:layout_height="match_parent" />
+</RelativeLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/category_list" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" />
+    <TextView android:id="@id/main_definition" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:textIsSelectable="true" style="@style/medium_text_style" />
+    <TextView android:id="@id/secondary_definition" android:layout_width="match_parent" android:layout_height="wrap_content" android:textIsSelectable="true" style="@style/small_text_style" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/synonyms_button" android:background="@drawable/selector_synonym" android:paddingLeft="4.0dp" android:paddingTop="2.0dp" android:paddingRight="4.0dp" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp">
+        <TextView android:layout_gravity="center_vertical" android:id="@id/synonyms_text" android:paddingLeft="6.0dp" android:paddingRight="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="0.0dp" android:text="@string/synonyms" style="@style/medium_text_style" />
+        <TextView android:textSize="@dimen/very_small_text_size" android:textColor="@color/strong_gray_text_color" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/synonyms_count" android:background="@drawable/shape_synonyms_count" android:layout_width="@dimen/synonyms_count_size" android:layout_height="@dimen/synonyms_count_size" android:layout_marginLeft="0.0dp" android:layout_marginTop="2.0dp" android:layout_marginRight="0.0dp" style="@style/very_small_text_style" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/synonyms_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@string/synonyms" app:srcCompat="@drawable/ic_synonyms" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/synonyms_list" android:padding="4.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</LinearLayout>

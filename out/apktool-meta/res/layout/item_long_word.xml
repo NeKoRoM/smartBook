@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.kursx.smartbook.shared.view.SwipeLayout android:id="@id/swipe" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/remove" android:layout_width="80.0dp" android:layout_height="match_parent">
+        <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@string/delete" app:srcCompat="@drawable/ic_delete" />
+    </FrameLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:baselineAligned="false">
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textColor="@color/gray_text_color" android:id="@id/language" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="14.0dp" android:text="En" android:layout_marginEnd="14.0dp" style="@style/small_text_style" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/strong_gray_text_color" android:id="@id/word" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/medium_text_style" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="16.0sp" android:textColor="@color/gray_text_color" android:ellipsize="end" android:id="@id/pos" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/verb" android:singleLine="true" style="@style/small_text_style" />
+            <TextView android:textSize="@dimen/small_text_size" android:textColor="@color/strong_gray_text_color" android:id="@id/translation" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/small_text_style" />
+        </LinearLayout>
+    </LinearLayout>
+</com.kursx.smartbook.shared.view.SwipeLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="bottom" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/close" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_margin="8.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/ic_close_light" />
+        <com.kursx.smartbook.shared.view.RoundedCornerLayout android:id="@id/layout" android:padding="6.0dp" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:layout_marginBottom="16.0dp" app:layout_constraintBottom_toTopOf="@id/bottom" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <VideoView android:id="@id/video" android:layout_width="wrap_content" android:layout_height="0.0dp" />
+        </com.kursx.smartbook.shared.view.RoundedCornerLayout>
+        <ImageView android:id="@id/frame" android:background="@drawable/shape_video" android:visibility="invisible" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="@id/layout" app:layout_constraintEnd_toEndOf="@id/layout" app:layout_constraintStart_toStartOf="@id/layout" app:layout_constraintTop_toTopOf="@id/layout" />
+        <ProgressBar android:id="@id/progress" android:layout_width="wrap_content" android:layout_height="wrap_content" android:indeterminate="true" app:layout_constraintBottom_toTopOf="@id/bottom" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <androidx.cardview.widget.CardView android:id="@id/bottom" android:layout_width="0.0dp" android:layout_height="wrap_content" app:cardBackgroundColor="@color/background" app:cardCornerRadius="8.0dp" app:cardElevation="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent">
+            <LinearLayout android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/black_text_color" android:gravity="center" android:id="@id/title" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/gray_text_color" android:gravity="center_horizontal" android:id="@id/description" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

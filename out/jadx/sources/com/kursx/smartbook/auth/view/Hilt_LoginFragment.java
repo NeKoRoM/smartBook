@@ -1,0 +1,120 @@
+package com.kursx.smartbook.auth.view;
+
+import android.app.Activity;
+import android.content.Context;
+import android.content.ContextWrapper;
+import android.os.Bundle;
+import android.view.LayoutInflater;
+import androidx.fragment.app.Fragment;
+import androidx.p504lifecycle.ViewModelProvider;
+import dagger.hilt.android.flags.FragmentGetContextFix;
+import dagger.hilt.android.internal.lifecycle.DefaultViewModelFactories;
+import dagger.hilt.android.internal.managers.FragmentComponentManager;
+import dagger.hilt.internal.GeneratedComponentManagerHolder;
+import dagger.hilt.internal.Preconditions;
+import dagger.hilt.internal.UnsafeCasts;
+
+/* JADX INFO: loaded from: classes6.dex */
+public abstract class Hilt_LoginFragment extends Fragment implements GeneratedComponentManagerHolder {
+
+    /* JADX INFO: renamed from: b */
+    private ContextWrapper f105951b;
+
+    /* JADX INFO: renamed from: c */
+    private boolean f105952c;
+
+    /* JADX INFO: renamed from: d */
+    private volatile FragmentComponentManager f105953d;
+
+    /* JADX INFO: renamed from: f */
+    private final Object f105954f;
+
+    /* JADX INFO: renamed from: g */
+    private boolean f105955g;
+
+    Hilt_LoginFragment(int i3) {
+        super(i3);
+        this.f105954f = new Object();
+        this.f105955g = false;
+    }
+
+    /* JADX INFO: renamed from: S */
+    private void m100218S() {
+        if (this.f105951b == null) {
+            this.f105951b = FragmentComponentManager.m143755b(super.getContext(), this);
+            this.f105952c = FragmentGetContextFix.m143730a(super.getContext());
+        }
+    }
+
+    @Override // dagger.hilt.internal.GeneratedComponentManager
+    /* JADX INFO: renamed from: C */
+    public final Object mo99920C() {
+        return m100219Q().mo99920C();
+    }
+
+    /* JADX INFO: renamed from: Q */
+    public final FragmentComponentManager m100219Q() {
+        if (this.f105953d == null) {
+            synchronized (this.f105954f) {
+                try {
+                    if (this.f105953d == null) {
+                        this.f105953d = m100220R();
+                    }
+                } catch (Throwable th) {
+                    throw th;
+                }
+            }
+        }
+        return this.f105953d;
+    }
+
+    /* JADX INFO: renamed from: R */
+    protected FragmentComponentManager m100220R() {
+        return new FragmentComponentManager(this);
+    }
+
+    /* JADX INFO: renamed from: T */
+    protected void m100221T() {
+        if (this.f105955g) {
+            return;
+        }
+        this.f105955g = true;
+        ((LoginFragment_GeneratedInjector) mo99920C()).mo99699p((LoginFragment) UnsafeCasts.m143789a(this));
+    }
+
+    @Override // androidx.fragment.app.Fragment
+    public Context getContext() {
+        if (super.getContext() == null && !this.f105952c) {
+            return null;
+        }
+        m100218S();
+        return this.f105951b;
+    }
+
+    @Override // androidx.fragment.app.Fragment, androidx.p504lifecycle.HasDefaultViewModelProviderFactory
+    public ViewModelProvider.Factory getDefaultViewModelProviderFactory() {
+        return DefaultViewModelFactories.m143735b(this, super.getDefaultViewModelProviderFactory());
+    }
+
+    @Override // androidx.fragment.app.Fragment
+    public void onAttach(Activity activity) {
+        super.onAttach(activity);
+        ContextWrapper contextWrapper = this.f105951b;
+        Preconditions.m143788c(contextWrapper == null || FragmentComponentManager.m143757d(contextWrapper) == activity, "onAttach called multiple times with different Context! Hilt Fragments should not be retained.", new Object[0]);
+        m100218S();
+        m100221T();
+    }
+
+    @Override // androidx.fragment.app.Fragment
+    public void onAttach(Context context) {
+        super.onAttach(context);
+        m100218S();
+        m100221T();
+    }
+
+    @Override // androidx.fragment.app.Fragment
+    public LayoutInflater onGetLayoutInflater(Bundle bundle) {
+        LayoutInflater layoutInflaterOnGetLayoutInflater = super.onGetLayoutInflater(bundle);
+        return layoutInflaterOnGetLayoutInflater.cloneInContext(FragmentComponentManager.m143756c(layoutInflaterOnGetLayoutInflater, this));
+    }
+}

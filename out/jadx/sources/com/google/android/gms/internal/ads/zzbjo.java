@@ -1,0 +1,21 @@
+package com.google.android.gms.internal.ads;
+
+import java.util.Map;
+
+/* JADX INFO: loaded from: classes5.dex */
+final class zzbjo implements zzbjr {
+    zzbjo() {
+    }
+
+    @Override // com.google.android.gms.internal.ads.zzbjr
+    public final /* bridge */ /* synthetic */ void zza(Object obj, Map map) {
+        zzcfk zzcfkVar = (zzcfk) obj;
+        if (map.keySet().contains("start")) {
+            zzcfkVar.zzN().zzl();
+        } else if (map.keySet().contains("stop")) {
+            zzcfkVar.zzN().zzm();
+        } else if (map.keySet().contains("cancel")) {
+            zzcfkVar.zzN().zzk();
+        }
+    }
+}

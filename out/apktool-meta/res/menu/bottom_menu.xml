@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/ic_bottom_home" android:id="@id/home_fragment" android:title="@string/main" />
+    <item android:icon="@drawable/ic_bottom_dictionary" android:id="@id/dictionary_fragment" android:title="@string/dictionary" />
+    <item android:icon="@drawable/ic_bottom_store" android:id="@id/store_fragment" android:title="@string/store" />
+    <item android:icon="@drawable/ic_bottom_translator" android:id="@id/translator_fragment" android:title="@string/translator" />
+    <item android:icon="@drawable/ic_bottom_settings" android:id="@id/settings_navigation" android:title="@string/settings" />
+</menu>

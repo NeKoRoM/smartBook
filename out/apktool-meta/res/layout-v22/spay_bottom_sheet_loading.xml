@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/spay_loading_sheet_height">
+        <androidx.appcompat.widget.LinearLayoutCompat android:gravity="center_horizontal" android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <androidx.core.widget.ContentLoadingProgressBar android:id="@id/spay_pb_progress_circular" android:background="@drawable/spay_loading_background" android:padding="@dimen/spay_inner_padding_progress_bar" android:visibility="visible" android:layout_width="@dimen/spay_width_progress_bar" android:layout_height="@dimen/spay_width_progress_bar" android:layout_marginBottom="@dimen/spay_large_margin" android:indeterminateTint="@color/spay_main_bank_green_color" style="?android:progressBarStyle" />
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/spay_tv_loading_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spay_sbsl_tv_loading_text_margin_horizontal" android:layout_marginRight="@dimen/spay_sbsl_tv_loading_text_margin_horizontal" android:text="@string/spay_bank_auth_loading_text" android:layout_marginHorizontal="@dimen/spay_sbsl_tv_loading_text_margin_horizontal" style="@style/SpayBottomSheet.MainTextStyle" />
+        </androidx.appcompat.widget.LinearLayoutCompat>
+        <include layout="@layout/spay_swipe_indicator" />
+    </FrameLayout>
+</androidx.core.widget.NestedScrollView>

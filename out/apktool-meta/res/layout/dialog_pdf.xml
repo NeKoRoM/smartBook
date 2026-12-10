@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/dialog_background" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:layout_gravity="center_horizontal" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" style="@style/large_text_style" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/pdf_to_epub_description" style="@style/medium_text_style" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/pdf_to_epub_description_2" style="@style/small_text_style" />
+    <TextView android:textColor="@color/theme_color" android:id="@id/zamzar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="https://www.zamzar.com" style="@style/medium_text_style" />
+    <TextView android:textColor="@color/theme_color" android:id="@id/ebook_online_convert" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="https://ebook.online-convert.com" style="@style/medium_text_style" />
+    <TextView android:textColor="@color/theme_color" android:id="@id/cloudconvert" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="https://cloudconvert.com" style="@style/medium_text_style" />
+    <TextView android:textColor="@color/theme_color" android:id="@id/convertio" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="https://convertio.co" style="@style/medium_text_style" />
+    <TextView android:textColor="@color/theme_color" android:id="@id/pdf24" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="https://tools.pdf24.org" style="@style/medium_text_style" />
+</LinearLayout>

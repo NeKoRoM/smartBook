@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/dialog_background" android:paddingLeft="8.0dp" android:paddingTop="8.0dp" android:paddingRight="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="8.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:gravity="center_horizontal" android:layout_gravity="center" android:id="@id/load_ru_title" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/large_text_style" />
+    <ImageView android:layout_gravity="center" android:id="@id/load_thumbnail" android:padding="10.0dp" android:layout_width="100.0dp" android:layout_height="100.0dp" app:srcCompat="@drawable/ic_launcher" />
+    <ProgressBar android:layout_gravity="center" android:id="@id/load_progress" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:progress="1" />
+    <TextView android:gravity="center_horizontal" android:layout_gravity="center" android:id="@id/load_author" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/medium_text_style" />
+    <LinearLayout android:id="@id/load_lang_layout" android:paddingLeft="3.0dp" android:paddingTop="3.0dp" android:paddingRight="3.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="3.0dp">
+        <TextView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/select_book_language" />
+        <Spinner android:layout_gravity="center_vertical" android:id="@id/load_lang_spinner" android:background="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <Button android:layout_gravity="center" android:id="@id/load_button" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="8.0dp" android:text="@string/open" android:layout_marginVertical="8.0dp" style="@style/empty_button" />
+</LinearLayout>

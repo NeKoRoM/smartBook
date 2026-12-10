@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/background" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/top_shadow" android:layout_width="match_parent" android:layout_height="@dimen/top_shadow" />
+    <View android:layout_below="@id/top_shadow" style="@style/line0_5" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/top_shadow" />
+    <LinearLayout android:orientation="vertical" android:background="@drawable/shape_bottom_layout" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="-16.0dp" android:layout_alignParentBottom="true" style="@style/elevation10">
+        <LinearLayout android:orientation="horizontal" android:id="@id/activity_settings_menu" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="16.0dp" app:srcCompat="@drawable/ic_back" />
+            <TextView android:textColor="@color/strong_gray_text_color" android:layout_gravity="center_vertical" android:id="@id/interface_settings_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/settings_colors" style="@style/large_text_style" />
+        </LinearLayout>
+        <View style="@style/line0_5" />
+        <fragment android:id="@id/interface_settings_fragment" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="16.0dp" app:defaultNavHost="true" app:navGraph="@navigation/interface_settings" class="androidx.navigation.fragment.NavHostFragment" />
+        <View style="@style/line0_5" />
+        <View android:id="@id/bottom_shadow" android:layout_width="match_parent" android:layout_height="@dimen/bottom_shadow" />
+    </LinearLayout>
+</RelativeLayout>

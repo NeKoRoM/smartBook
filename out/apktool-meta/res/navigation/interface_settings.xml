@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/interface_settings_navigation" app:startDestination="@id/activity_settings_menu"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="@string/settings_colors" android:name="com.kursx.smartbook.settings.reader.MenuFragment" android:id="@id/activity_settings_menu">
+        <action android:id="@id/fragment_colors" app:destination="@id/fragment_colors" />
+        <action android:id="@id/fragment_fonts" app:destination="@id/fragment_fonts" />
+        <action android:id="@id/fragment_settings" app:destination="@id/fragment_settings" />
+        <action android:id="@id/fragment_sizes" app:destination="@id/fragment_sizes" />
+        <action android:id="@id/fragment_wallpapers" app:destination="@id/fragment_wallpapers" />
+        <action android:id="@id/fragment_theme" app:destination="@id/fragment_theme" />
+    </fragment>
+    <fragment android:label="@string/colors" android:name="com.kursx.smartbook.settings.reader.colors.ColorsFragment" android:id="@id/fragment_colors">
+        <action android:id="@id/fragment_color_pager" app:destination="@id/fragment_color_pager" />
+    </fragment>
+    <fragment android:label="@string/font" android:name="com.kursx.smartbook.settings.reader.fonts.FontsFragment" android:id="@id/fragment_fonts">
+        <action android:id="@id/fragment_font_picker" app:destination="@id/fragment_font_picker" />
+    </fragment>
+    <fragment android:label="@string/settings" android:name="com.kursx.smartbook.settings.reader.InterfaceSettingsFragment" android:id="@id/fragment_settings" />
+    <fragment android:label="@string/size" android:name="com.kursx.smartbook.settings.reader.SizesFragment" android:id="@id/fragment_sizes" />
+    <fragment android:label="@string/wallpaper" android:name="com.kursx.smartbook.settings.reader.WallpapersFragment" android:id="@id/fragment_wallpapers" />
+    <fragment android:name="com.kursx.smartbook.settings.reader.fonts.FontPickerFragment" android:id="@id/fragment_font_picker" />
+    <fragment android:name="com.kursx.smartbook.settings.reader.colors.ColorsPagerFragment" android:id="@id/fragment_color_pager" />
+    <fragment android:label="@string/theme" android:name="com.kursx.smartbook.settings.reader.ThemeFragment" android:id="@id/fragment_theme" />
+</navigation>

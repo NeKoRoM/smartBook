@@ -1,0 +1,6 @@
+package retrofit2;
+
+/* JADX INFO: renamed from: retrofit2.f */
+/* JADX INFO: loaded from: classes11.dex */
+public abstract /* synthetic */ class AbstractC26065f {
+}

@@ -1,0 +1,63 @@
+package androidx.compose.material3;
+
+import androidx.compose.p005ui.graphics.Color;
+import androidx.compose.runtime.Immutable;
+import com.mbridge.msdk.foundation.download.core.DownloadCommon;
+import kotlin.Metadata;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+import kotlin.jvm.internal.SourceDebugExtension;
+
+/* JADX INFO: loaded from: classes12.dex */
+@Immutable
+@Metadata(m150670d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0010\u000b\n\u0002\b\u0007\n\u0002\u0010\b\n\u0002\b\u000b\b\u0007\u0018\u00002\u00020\u0001B'\u0012\u0006\u0010\u0003\u001a\u00020\u0002\u0012\u0006\u0010\u0004\u001a\u00020\u0002\u0012\u0006\u0010\u0005\u001a\u00020\u0002\u0012\u0006\u0010\u0006\u001a\u00020\u0002¢\u0006\u0004\b\u0007\u0010\bJ\u001d\u0010\u000b\u001a\u00020\u00022\u0006\u0010\n\u001a\u00020\tH\u0001ø\u0001\u0000ø\u0001\u0001¢\u0006\u0004\b\u000b\u0010\fJ\u001d\u0010\r\u001a\u00020\u00022\u0006\u0010\n\u001a\u00020\tH\u0001ø\u0001\u0000ø\u0001\u0001¢\u0006\u0004\b\r\u0010\fJ\u001a\u0010\u000f\u001a\u00020\t2\b\u0010\u000e\u001a\u0004\u0018\u00010\u0001H\u0096\u0002¢\u0006\u0004\b\u000f\u0010\u0010J\u000f\u0010\u0012\u001a\u00020\u0011H\u0016¢\u0006\u0004\b\u0012\u0010\u0013R\u001d\u0010\u0003\u001a\u00020\u00028\u0006ø\u0001\u0001ø\u0001\u0000¢\u0006\f\n\u0004\b\u000b\u0010\u0014\u001a\u0004\b\u0015\u0010\u0016R\u001d\u0010\u0004\u001a\u00020\u00028\u0006ø\u0001\u0001ø\u0001\u0000¢\u0006\f\n\u0004\b\r\u0010\u0014\u001a\u0004\b\u0017\u0010\u0016R\u001d\u0010\u0005\u001a\u00020\u00028\u0006ø\u0001\u0001ø\u0001\u0000¢\u0006\f\n\u0004\b\u0018\u0010\u0014\u001a\u0004\b\u0019\u0010\u0016R\u001d\u0010\u0006\u001a\u00020\u00028\u0006ø\u0001\u0001ø\u0001\u0000¢\u0006\f\n\u0004\b\u001a\u0010\u0014\u001a\u0004\b\u001b\u0010\u0016\u0082\u0002\u000b\n\u0002\b!\n\u0005\b¡\u001e0\u0001¨\u0006\u001c"}, m150671d2 = {"Landroidx/compose/material3/CardColors;", "", "Landroidx/compose/ui/graphics/Color;", "containerColor", "contentColor", "disabledContainerColor", "disabledContentColor", "<init>", "(JJJJLkotlin/jvm/internal/DefaultConstructorMarker;)V", "", "enabled", "a", "(Z)J", DownloadCommon.DOWNLOAD_REPORT_FIND_FILE_RESULT_VALUE_B, "other", "equals", "(Ljava/lang/Object;)Z", "", "hashCode", "()I", "J", "getContainerColor-0d7_KjU", "()J", "getContentColor-0d7_KjU", "c", "getDisabledContainerColor-0d7_KjU", DownloadCommon.DOWNLOAD_REPORT_FIND_FILE_RESULT_VALUE_D, "getDisabledContentColor-0d7_KjU", "material3_release"}, m150672k = 1, m150673mv = {1, 8, 0}, m150675xi = 48)
+@SourceDebugExtension
+public final class CardColors {
+
+    /* JADX INFO: renamed from: a, reason: from kotlin metadata */
+    private final long containerColor;
+
+    /* JADX INFO: renamed from: b, reason: from kotlin metadata */
+    private final long contentColor;
+
+    /* JADX INFO: renamed from: c, reason: from kotlin metadata */
+    private final long disabledContainerColor;
+
+    /* JADX INFO: renamed from: d, reason: from kotlin metadata */
+    private final long disabledContentColor;
+
+    private CardColors(long j3, long j4, long j5, long j6) {
+        this.containerColor = j3;
+        this.contentColor = j4;
+        this.disabledContainerColor = j5;
+        this.disabledContentColor = j6;
+    }
+
+    public /* synthetic */ CardColors(long j3, long j4, long j5, long j6, DefaultConstructorMarker defaultConstructorMarker) {
+        this(j3, j4, j5, j6);
+    }
+
+    /* JADX INFO: renamed from: a */
+    public final long m10991a(boolean enabled) {
+        return enabled ? this.containerColor : this.disabledContainerColor;
+    }
+
+    /* JADX INFO: renamed from: b */
+    public final long m10992b(boolean enabled) {
+        return enabled ? this.contentColor : this.disabledContentColor;
+    }
+
+    public boolean equals(Object other) {
+        if (this == other) {
+            return true;
+        }
+        if (other == null || !(other instanceof CardColors)) {
+            return false;
+        }
+        CardColors cardColors = (CardColors) other;
+        return Color.m17828n(this.containerColor, cardColors.containerColor) && Color.m17828n(this.contentColor, cardColors.contentColor) && Color.m17828n(this.disabledContainerColor, cardColors.disabledContainerColor) && Color.m17828n(this.disabledContentColor, cardColors.disabledContentColor);
+    }
+
+    public int hashCode() {
+        return (((((Color.m17834t(this.containerColor) * 31) + Color.m17834t(this.contentColor)) * 31) + Color.m17834t(this.disabledContainerColor)) * 31) + Color.m17834t(this.disabledContentColor);
+    }
+}

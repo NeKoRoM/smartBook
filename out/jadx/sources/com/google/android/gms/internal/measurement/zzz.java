@@ -1,0 +1,34 @@
+package com.google.android.gms.internal.measurement;
+
+import com.google.common.annotations.VisibleForTesting;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
+/* JADX INFO: loaded from: classes14.dex */
+public final class zzz extends zzal {
+    private final zzl zzk;
+
+    @VisibleForTesting
+    private final Map<String, zzal> zzl;
+
+    public zzz(zzl zzlVar) {
+        super("require");
+        this.zzl = new HashMap();
+        this.zzk = zzlVar;
+    }
+
+    @Override // com.google.android.gms.internal.measurement.zzal
+    public final zzaq zza(zzh zzhVar, List<zzaq> list) {
+        zzg.zza("require", 1, list);
+        String strZzf = zzhVar.zza(list.get(0)).zzf();
+        if (this.zzl.containsKey(strZzf)) {
+            return this.zzl.get(strZzf);
+        }
+        zzaq zzaqVarZza = this.zzk.zza(strZzf);
+        if (zzaqVarZza instanceof zzal) {
+            this.zzl.put(strZzf, (zzal) zzaqVarZza);
+        }
+        return zzaqVarZza;
+    }
+}

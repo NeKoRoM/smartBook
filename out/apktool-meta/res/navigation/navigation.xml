@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/navigation" app:startDestination="@id/splash_fragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="com.kursx.smartbook.home.SplashFragment" android:id="@id/splash_fragment">
+        <action android:id="@id/action_show_new_onboarding" app:destination="@id/onboarding_new_fragment" app:popUpTo="@id/splash_fragment" app:popUpToInclusive="true" />
+        <action android:id="@id/action_show_onboarding" app:destination="@id/onboarding_fragment" app:popUpTo="@id/splash_fragment" app:popUpToInclusive="true" />
+        <action android:id="@id/action_main_host" app:destination="@id/main_host_fragment" app:popUpTo="@id/splash_fragment" app:popUpToInclusive="true" />
+    </fragment>
+    <fragment android:name="com.kursx.smartbook.MainHostFragment" android:id="@id/main_host_fragment">
+        <action android:id="@id/action_show_onboarding" app:destination="@id/onboarding_fragment" />
+        <action android:id="@id/action_show_new_onboarding" app:destination="@id/onboarding_new_fragment" />
+    </fragment>
+    <fragment android:name="com.kursx.smartbook.home.onboarding.OldOnboardingFragment" android:id="@id/onboarding_fragment">
+        <action android:id="@id/action_main_host" app:destination="@id/main_host_fragment" app:popUpTo="@id/main_host_fragment" app:popUpToInclusive="true" />
+    </fragment>
+    <fragment android:name="com.kursx.smartbook.onboarding.OnboardingFragment" android:id="@id/onboarding_new_fragment">
+        <action android:id="@id/action_main_host" app:destination="@id/main_host_fragment" app:popUpTo="@id/main_host_fragment" app:popUpToInclusive="true" />
+    </fragment>
+</navigation>

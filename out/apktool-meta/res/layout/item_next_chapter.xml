@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/chapter_item_card" android:background="@color/transparent" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="16.0dp" android:layout_toLeftOf="@id/chapter_item_completed" android:layout_marginEnd="16.0dp" android:layout_toStartOf="@id/chapter_item_completed">
+        <TextView android:textSize="@dimen/large_text_size" android:textColor="@color/anti_background" android:id="@id/chapter_item_title" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <TextView android:id="@id/chapter_item_subtitle" android:layout_width="match_parent" style="@style/small_text_style" />
+    </LinearLayout>
+    <ImageView android:id="@id/chapter_item_completed" android:visibility="invisible" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="false" app:srcCompat="@drawable/ic_positive_mark" />
+    <ImageView android:id="@id/chapter_item_mark" android:visibility="invisible" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginRight="2.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_marginEnd="2.0dp" android:layout_alignParentEnd="true" app:srcCompat="@drawable/ic_bookmark" />
+</RelativeLayout>

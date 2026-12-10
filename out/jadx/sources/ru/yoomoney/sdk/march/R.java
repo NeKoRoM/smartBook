@@ -1,0 +1,8 @@
+package ru.yoomoney.sdk.march;
+
+/* JADX INFO: loaded from: classes13.dex */
+public final class R {
+
+    public static final class id {
+    }
+}

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider android:initialLayout="@layout/widget_launcher" android:previewImage="@drawable/ic_main_translator"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

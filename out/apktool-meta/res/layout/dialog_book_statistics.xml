@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="match_parent" app:cardBackgroundColor="@color/dialog_background" app:contentPadding="14.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="1.0dp" android:layout_marginRight="1.0dp" android:layout_marginBottom="16.0dp" app:layout_constraintBottom_toTopOf="@id/word_statistics" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" />
+        <Button android:textColor="@color/theme_color" android:layout_gravity="center_horizontal" android:id="@id/word_statistics" android:layout_width="0.0dp" android:layout_marginLeft="1.0dp" android:layout_marginRight="1.0dp" android:layout_marginBottom="6.0dp" android:text="@string/word_statistics" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" style="@style/empty_button" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

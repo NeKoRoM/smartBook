@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="abc_config_prefDialogWidth">440.0dp</dimen>
+    <dimen name="abc_dialog_fixed_height_major">60.000004%</dimen>
+    <dimen name="abc_dialog_fixed_height_minor">90.0%</dimen>
+    <dimen name="abc_dialog_fixed_width_major">60.000004%</dimen>
+    <dimen name="abc_dialog_fixed_width_minor">90.0%</dimen>
+    <dimen name="abc_dialog_min_width_major">55.000008%</dimen>
+    <dimen name="abc_dialog_min_width_minor">79.99999%</dimen>
+    <dimen name="books_preview">94.0dp</dimen>
+    <dimen name="books_preview_height">132.0dp</dimen>
+    <dimen name="books_preview_width">86.0dp</dimen>
+    <dimen name="buttons_size">64.0dp</dimen>
+    <dimen name="large_text_size">22.0sp</dimen>
+    <dimen name="medium_text_size">19.0sp</dimen>
+    <dimen name="small_text_size">16.0sp</dimen>
+    <dimen name="synonyms_count_size">22.0dp</dimen>
+    <dimen name="very_small_text_size">14.0sp</dimen>
+</resources>

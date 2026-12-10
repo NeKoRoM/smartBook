@@ -7,9 +7,8 @@
 __pycache__/
 *.pyc
 
-# Large binaries & decompiled output
+# Large binaries
 *.apk
-out/
 
 # Rust build artifacts
 smartbook-rs/target/

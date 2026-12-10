@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/root" android:background="@color/background" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/appbar" android:layout_width="match_parent" android:layout_height="wrap_content" app:elevation="0.0dp">
+        <View style="@style/line0_5" />
+        <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:background="@color/background" android:layout_width="match_parent" android:layout_height="@dimen/toolbar_height" app:menu="@menu/statistics_menu" app:navigationIcon="@drawable/ic_back" app:title="@string/books" />
+        <View style="@style/line0_5" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <RelativeLayout android:id="@id/view2" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="16.0dp" android:layout_marginRight="16.0dp" android:layout_above="@id/statistics_center" android:layout_below="@id/appbar" android:layout_marginHorizontal="16.0dp">
+        <TextView android:textColor="@color/anti_background" android:id="@id/textView4" android:text="@string/reading_time" android:layout_centerHorizontal="true" style="@style/large_text_style" />
+        <FrameLayout android:id="@id/statistics_chart" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/statistics_month_spinner" android:layout_below="@id/textView4" />
+        <com.kursx.smartbook.shared.view.DropDown android:id="@id/statistics_month_spinner" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+        <TextView android:textColor="@color/theme_color" android:gravity="end" android:id="@id/statistics_month_time" android:layout_above="@id/statistics_chart" android:layout_alignParentRight="true" android:layout_alignParentEnd="true" style="@style/small_text_style" />
+    </RelativeLayout>
+    <FrameLayout android:id="@id/statistics_center" android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_centerVertical="true" />
+    <LinearLayout android:orientation="vertical" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/statistics_center" android:paddingHorizontal="16.0dp">
+        <RelativeLayout android:gravity="center_vertical" android:id="@id/statistics_achievement_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="4.0dp" android:layout_marginVertical="4.0dp">
+            <TextView android:id="@id/statistics_achievement_score_label" android:text="@string/overall_speed" android:layout_toLeftOf="@id/statistics_achievement_score" android:layout_alignParentLeft="true" android:layout_toStartOf="@id/statistics_achievement_score" android:layout_alignParentStart="true" style="@style/medium_text_style" />
+            <TextView android:gravity="end" android:id="@id/statistics_achievement_score" android:layout_alignParentRight="true" android:layout_alignParentEnd="true" style="@style/medium_text_style" />
+        </RelativeLayout>
+        <RelativeLayout android:gravity="center_vertical" android:id="@id/statistics_leader_board_layout" android:paddingTop="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/clickable_ripple">
+            <ImageView android:id="@id/statistics_leader_board" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_margin="4.0dp" android:layout_centerVertical="true" android:contentDescription="@string/statistics" app:srcCompat="@drawable/ic_leader_board" />
+            <TextView android:textStyle="normal" android:textColor="@color/theme_color" android:text="@string/total_time" android:layout_toLeftOf="@id/statistics_high_score" android:layout_toRightOf="@id/statistics_leader_board" android:layout_centerVertical="true" android:layout_toStartOf="@id/statistics_high_score" android:layout_toEndOf="@id/statistics_leader_board" style="@style/medium_clickable_text" />
+            <TextView android:textColor="@color/theme_color" android:gravity="end" android:id="@id/statistics_high_score" android:paddingLeft="4.0dp" android:paddingRight="4.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" android:paddingHorizontal="4.0dp" style="@style/medium_text_style" />
+        </RelativeLayout>
+        <RelativeLayout android:gravity="center_vertical" android:id="@id/statistics_known_layout" android:paddingTop="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/clickable_ripple">
+            <ImageView android:id="@id/statistics_known" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_margin="4.0dp" android:layout_centerVertical="true" android:contentDescription="@string/statistics" app:srcCompat="@drawable/ic_learnt" />
+            <TextView android:textStyle="normal" android:textColor="@color/theme_color" android:layout_width="match_parent" android:text="@string/learnt_words" android:layout_toRightOf="@id/statistics_known" android:layout_centerVertical="true" android:layout_toEndOf="@id/statistics_known" style="@style/medium_text_style" />
+            <TextView android:textColor="@color/theme_color" android:gravity="end" android:id="@id/statistics_learned" android:paddingLeft="4.0dp" android:paddingRight="4.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" android:paddingHorizontal="4.0dp" style="@style/medium_text_style" />
+        </RelativeLayout>
+        <FrameLayout android:id="@id/top_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/statistics_list" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="8.0dp" />
+    </LinearLayout>
+    <View android:layout_alignParentBottom="true" style="@style/line0_5" />
+    <androidx.fragment.app.FragmentContainerView android:id="@id/statistics_fragment_container" android:layout_width="match_parent" android:layout_height="match_parent" />
+</RelativeLayout>

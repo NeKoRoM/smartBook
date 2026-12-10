@@ -1,0 +1,21 @@
+package com.bytedance.sdk.component.adexpress.dynamic.animation.YFl;
+
+import android.animation.ObjectAnimator;
+import android.view.View;
+import java.util.ArrayList;
+import java.util.List;
+
+/* JADX INFO: loaded from: classes11.dex */
+public class NjR extends AlY {
+    public NjR(View view, com.bytedance.sdk.component.adexpress.dynamic.AlY.YFl yFl) {
+        super(view, yFl);
+    }
+
+    @Override // com.bytedance.sdk.component.adexpress.dynamic.animation.YFl.AlY
+    List<ObjectAnimator> YFl() {
+        ObjectAnimator duration = ObjectAnimator.ofFloat(this.f64290tN, "rotation", 0.0f, 360.0f).setDuration((int) (this.f64289Sg.m57135nc() * 1000.0d));
+        ArrayList arrayList = new ArrayList();
+        arrayList.add(YFl(duration));
+        return arrayList;
+    }
+}

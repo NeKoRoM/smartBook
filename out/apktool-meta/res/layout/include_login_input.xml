@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/login_password_input_login_title" android:text="@string/login" style="@style/small_text_style" />
+    <EditText android:id="@id/email" android:layout_marginTop="4.0dp" android:hint="@string/enter_login" android:inputType="textEmailAddress" style="@style/login_edit_text" />
+    <TextView android:id="@id/password_label" android:text="@string/password" style="@style/small_text_style" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp">
+        <EditText android:id="@id/password" android:hint="@string/enter_password" android:inputType="textPassword" style="@style/login_edit_text" />
+        <ImageView android:layout_gravity="end" android:id="@id/show_password" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:contentDescription="@string/password" android:layout_marginEnd="8.0dp" app:srcCompat="@drawable/selector_eye_button" />
+    </FrameLayout>
+</LinearLayout>

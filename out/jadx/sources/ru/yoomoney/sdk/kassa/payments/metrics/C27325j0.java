@@ -1,0 +1,28 @@
+package ru.yoomoney.sdk.kassa.payments.metrics;
+
+import ru.yoomoney.sdk.kassa.payments.checkoutParameters.SavePaymentMethod;
+
+/* JADX INFO: renamed from: ru.yoomoney.sdk.kassa.payments.metrics.j0 */
+/* JADX INFO: loaded from: classes5.dex */
+public final /* synthetic */ class C27325j0 {
+
+    /* JADX INFO: renamed from: a */
+    public static final /* synthetic */ int[] f192663a;
+
+    static {
+        int[] iArr = new int[SavePaymentMethod.values().length];
+        try {
+            iArr[SavePaymentMethod.OFF.ordinal()] = 1;
+        } catch (NoSuchFieldError unused) {
+        }
+        try {
+            iArr[SavePaymentMethod.ON.ordinal()] = 2;
+        } catch (NoSuchFieldError unused2) {
+        }
+        try {
+            iArr[SavePaymentMethod.USER_SELECTS.ordinal()] = 3;
+        } catch (NoSuchFieldError unused3) {
+        }
+        f192663a = iArr;
+    }
+}

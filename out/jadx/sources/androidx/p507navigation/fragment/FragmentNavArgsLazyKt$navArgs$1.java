@@ -1,0 +1,26 @@
+package androidx.p507navigation.fragment;
+
+import android.os.Bundle;
+import androidx.fragment.app.Fragment;
+import com.mbridge.msdk.foundation.download.core.DownloadCommon;
+import kotlin.Metadata;
+import kotlin.jvm.functions.Function0;
+import kotlin.jvm.internal.Lambda;
+
+/* JADX INFO: loaded from: classes8.dex */
+@Metadata(m150670d1 = {"\u0000\u000e\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0003\u001a\u00020\u0002\"\n\b\u0000\u0010\u0001\u0018\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0003\u0010\u0004"}, m150671d2 = {"Landroidx/navigation/NavArgs;", "Args", "Landroid/os/Bundle;", DownloadCommon.DOWNLOAD_REPORT_FIND_FILE_RESULT_VALUE_B, "()Landroid/os/Bundle;"}, m150672k = 3, m150673mv = {1, 8, 0})
+public final class FragmentNavArgsLazyKt$navArgs$1 extends Lambda implements Function0<Bundle> {
+
+    /* JADX INFO: renamed from: g */
+    final /* synthetic */ Fragment f46012g;
+
+    @Override // kotlin.jvm.functions.Function0
+    /* JADX INFO: renamed from: b, reason: merged with bridge method [inline-methods] */
+    public final Bundle invoke() {
+        Bundle arguments = this.f46012g.getArguments();
+        if (arguments != null) {
+            return arguments;
+        }
+        throw new IllegalStateException("Fragment " + this.f46012g + " has null arguments");
+    }
+}

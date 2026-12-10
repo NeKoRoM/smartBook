@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@color/dialog_background" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:gravity="center_horizontal" android:id="@id/available_reverso" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/reverso_available_langs" style="@style/medium_text_style" />
+        <TextView android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/available_reverso_langs" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/small_text_style" />
+    </LinearLayout>
+</ScrollView>

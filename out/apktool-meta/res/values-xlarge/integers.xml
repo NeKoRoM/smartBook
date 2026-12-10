@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="layout">3</integer>
+    <integer name="reader_text">30</integer>
+    <integer name="staggered_columns">2</integer>
+</resources>

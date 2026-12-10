@@ -1,0 +1,14 @@
+package com.json.mediationsdk.adunit.adapter.internal;
+
+import android.app.Activity;
+import com.json.mediationsdk.ISBannerSize;
+import com.json.mediationsdk.adunit.adapter.internal.listener.AdapterAdListener;
+import com.json.mediationsdk.adunit.adapter.utility.AdData;
+import org.jetbrains.annotations.NotNull;
+
+/* JADX INFO: loaded from: classes5.dex */
+public interface AdapterBannerInterface<Listener extends AdapterAdListener> {
+    void destroyAd(@NotNull AdData adData);
+
+    void loadAd(@NotNull AdData adData, @NotNull Activity activity, @NotNull ISBannerSize iSBannerSize, @NotNull Listener listener);
+}

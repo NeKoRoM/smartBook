@@ -1,0 +1,147 @@
+package androidx.compose.material;
+
+import com.google.android.gms.ads.RequestConfiguration;
+import com.json.C14170v8;
+import com.mbridge.msdk.foundation.download.core.DownloadCommon;
+import java.util.Iterator;
+import java.util.Map;
+import kotlin.Metadata;
+import kotlin.collections.CollectionsKt;
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.jvm.internal.SourceDebugExtension;
+
+/* JADX INFO: loaded from: classes12.dex */
+@Metadata(m150670d1 = {"\u00006\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010$\n\u0002\u0010\u0007\n\u0002\b\u0006\n\u0002\u0010\u000b\n\u0002\b\u000b\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0002\b\u0006\b\u0002\u0018\u0000*\u0004\b\u0000\u0010\u00012\b\u0012\u0004\u0012\u00028\u00000\u0002B\u001b\u0012\u0012\u0010\u0005\u001a\u000e\u0012\u0004\u0012\u00028\u0000\u0012\u0004\u0012\u00020\u00040\u0003¢\u0006\u0004\b\u0006\u0010\u0007J\u0017\u0010\t\u001a\u00020\u00042\u0006\u0010\b\u001a\u00028\u0000H\u0016¢\u0006\u0004\b\t\u0010\nJ\u0017\u0010\f\u001a\u00020\u000b2\u0006\u0010\b\u001a\u00028\u0000H\u0016¢\u0006\u0004\b\f\u0010\rJ\u0019\u0010\u000f\u001a\u0004\u0018\u00018\u00002\u0006\u0010\u000e\u001a\u00020\u0004H\u0016¢\u0006\u0004\b\u000f\u0010\u0010J!\u0010\u0012\u001a\u0004\u0018\u00018\u00002\u0006\u0010\u000e\u001a\u00020\u00042\u0006\u0010\u0011\u001a\u00020\u000bH\u0016¢\u0006\u0004\b\u0012\u0010\u0013J\u000f\u0010\u0014\u001a\u00020\u0004H\u0016¢\u0006\u0004\b\u0014\u0010\u0015J\u000f\u0010\u0016\u001a\u00020\u0004H\u0016¢\u0006\u0004\b\u0016\u0010\u0015J\u001a\u0010\u0019\u001a\u00020\u000b2\b\u0010\u0018\u001a\u0004\u0018\u00010\u0017H\u0096\u0002¢\u0006\u0004\b\u0019\u0010\rJ\u000f\u0010\u001b\u001a\u00020\u001aH\u0016¢\u0006\u0004\b\u001b\u0010\u001cJ\u000f\u0010\u001e\u001a\u00020\u001dH\u0016¢\u0006\u0004\b\u001e\u0010\u001fR \u0010\u0005\u001a\u000e\u0012\u0004\u0012\u00028\u0000\u0012\u0004\u0012\u00020\u00040\u00038\u0002X\u0082\u0004¢\u0006\u0006\n\u0004\b\u0012\u0010 R\u0014\u0010\"\u001a\u00020\u001a8VX\u0096\u0004¢\u0006\u0006\u001a\u0004\b!\u0010\u001c¨\u0006#"}, m150671d2 = {"Landroidx/compose/material/MapDraggableAnchors;", RequestConfiguration.MAX_AD_CONTENT_RATING_T, "Landroidx/compose/material/DraggableAnchors;", "", "", "anchors", "<init>", "(Ljava/util/Map;)V", "value", "e", "(Ljava/lang/Object;)F", "", "c", "(Ljava/lang/Object;)Z", C14170v8.h.f104147L, DownloadCommon.DOWNLOAD_REPORT_FIND_FILE_RESULT_VALUE_B, "(F)Ljava/lang/Object;", "searchUpwards", "a", "(FZ)Ljava/lang/Object;", DownloadCommon.DOWNLOAD_REPORT_FIND_FILE_RESULT_VALUE_D, "()F", "f", "", "other", "equals", "", "hashCode", "()I", "", "toString", "()Ljava/lang/String;", "Ljava/util/Map;", "getSize", "size", "material_release"}, m150672k = 1, m150673mv = {1, 8, 0}, m150675xi = 48)
+@SourceDebugExtension
+final class MapDraggableAnchors<T> implements DraggableAnchors<T> {
+
+    /* JADX INFO: renamed from: a, reason: from kotlin metadata */
+    private final Map anchors;
+
+    public MapDraggableAnchors(Map map) {
+        this.anchors = map;
+    }
+
+    @Override // androidx.compose.material.DraggableAnchors
+    /* JADX INFO: renamed from: a */
+    public Object mo9539a(float position, boolean searchUpwards) {
+        T next;
+        Iterator<T> it = this.anchors.entrySet().iterator();
+        if (it.hasNext()) {
+            next = it.next();
+            if (it.hasNext()) {
+                float fFloatValue = ((Number) ((Map.Entry) next).getValue()).floatValue();
+                float f3 = searchUpwards ? fFloatValue - position : position - fFloatValue;
+                if (f3 < 0.0f) {
+                    f3 = Float.POSITIVE_INFINITY;
+                }
+                do {
+                    T next2 = it.next();
+                    float fFloatValue2 = ((Number) ((Map.Entry) next2).getValue()).floatValue();
+                    float f4 = searchUpwards ? fFloatValue2 - position : position - fFloatValue2;
+                    if (f4 < 0.0f) {
+                        f4 = Float.POSITIVE_INFINITY;
+                    }
+                    if (Float.compare(f3, f4) > 0) {
+                        next = next2;
+                        f3 = f4;
+                    }
+                } while (it.hasNext());
+            }
+        } else {
+            next = null;
+        }
+        Map.Entry entry = (Map.Entry) next;
+        if (entry != null) {
+            return entry.getKey();
+        }
+        return null;
+    }
+
+    @Override // androidx.compose.material.DraggableAnchors
+    /* JADX INFO: renamed from: b */
+    public Object mo9540b(float position) {
+        T next;
+        Iterator<T> it = this.anchors.entrySet().iterator();
+        if (it.hasNext()) {
+            next = it.next();
+            if (it.hasNext()) {
+                float fAbs = Math.abs(position - ((Number) ((Map.Entry) next).getValue()).floatValue());
+                do {
+                    T next2 = it.next();
+                    float fAbs2 = Math.abs(position - ((Number) ((Map.Entry) next2).getValue()).floatValue());
+                    if (Float.compare(fAbs, fAbs2) > 0) {
+                        next = next2;
+                        fAbs = fAbs2;
+                    }
+                } while (it.hasNext());
+            }
+        } else {
+            next = null;
+        }
+        Map.Entry entry = (Map.Entry) next;
+        if (entry != null) {
+            return entry.getKey();
+        }
+        return null;
+    }
+
+    @Override // androidx.compose.material.DraggableAnchors
+    /* JADX INFO: renamed from: c */
+    public boolean mo9541c(Object value) {
+        return this.anchors.containsKey(value);
+    }
+
+    @Override // androidx.compose.material.DraggableAnchors
+    /* JADX INFO: renamed from: d */
+    public float mo9542d() {
+        Float fO0 = CollectionsKt.m151101O0(this.anchors.values());
+        if (fO0 != null) {
+            return fO0.floatValue();
+        }
+        return Float.NaN;
+    }
+
+    @Override // androidx.compose.material.DraggableAnchors
+    /* JADX INFO: renamed from: e */
+    public float mo9543e(Object value) {
+        Float f3 = (Float) this.anchors.get(value);
+        if (f3 != null) {
+            return f3.floatValue();
+        }
+        return Float.NaN;
+    }
+
+    public boolean equals(Object other) {
+        if (this == other) {
+            return true;
+        }
+        if (other instanceof MapDraggableAnchors) {
+            return Intrinsics.m151739e(this.anchors, ((MapDraggableAnchors) other).anchors);
+        }
+        return false;
+    }
+
+    @Override // androidx.compose.material.DraggableAnchors
+    /* JADX INFO: renamed from: f */
+    public float mo9544f() {
+        Float fL0 = CollectionsKt.m151098L0(this.anchors.values());
+        if (fL0 != null) {
+            return fL0.floatValue();
+        }
+        return Float.NaN;
+    }
+
+    @Override // androidx.compose.material.DraggableAnchors
+    public int getSize() {
+        return this.anchors.size();
+    }
+
+    public int hashCode() {
+        return this.anchors.hashCode() * 31;
+    }
+
+    public String toString() {
+        return "MapDraggableAnchors(" + this.anchors + ')';
+    }
+}

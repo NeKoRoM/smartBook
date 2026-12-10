@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/settings_theme" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Theme.MaterialComponents.DayNight"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/settings_theme_day_layout" style="@style/theme_item">
+        <ImageView android:layout_gravity="center" android:id="@id/settings_theme_day_img" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" app:srcCompat="@drawable/ic_theme_day" />
+        <TextView android:textSize="18.0sp" android:textColor="@color/gray_text_color" android:ellipsize="marquee" android:gravity="center" android:id="@id/settings_theme_day_text" android:paddingBottom="2.0dp" android:layout_marginRight="16.0dp" android:layout_marginBottom="2.0dp" android:text="@string/day" android:singleLine="true" android:layout_toRightOf="@id/settings_theme_day_img" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_marginEnd="16.0dp" android:layout_toEndOf="@id/settings_theme_day_img" android:layout_alignParentEnd="true" style="@style/medium_text_style" />
+    </RelativeLayout>
+    <View android:layout_width="8.0dp" android:layout_height="0.0dp" />
+    <RelativeLayout android:id="@id/settings_theme_night_layout" style="@style/theme_item">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/settings_theme_night_img" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" app:srcCompat="@drawable/ic_theme_night" />
+        <TextView android:textSize="18.0sp" android:textColor="@color/gray_text_color" android:ellipsize="marquee" android:gravity="center" android:id="@id/settings_theme_night_text" android:paddingBottom="2.0dp" android:layout_marginRight="16.0dp" android:text="@string/night" android:singleLine="true" android:layout_toRightOf="@id/settings_theme_night_img" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_marginEnd="16.0dp" android:layout_toEndOf="@id/settings_theme_night_img" android:layout_alignParentEnd="true" style="@style/medium_text_style" />
+    </RelativeLayout>
+    <View android:layout_width="8.0dp" android:layout_height="0.0dp" />
+    <RelativeLayout android:id="@id/settings_theme_auto_layout" style="@style/theme_item">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/settings_theme_auto_img" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" app:srcCompat="@drawable/ic_theme_auto" />
+        <TextView android:textSize="18.0sp" android:textColor="@color/gray_text_color" android:ellipsize="marquee" android:gravity="center" android:id="@id/settings_theme_auto_text" android:paddingBottom="2.0dp" android:layout_marginRight="16.0dp" android:text="@string/auto" android:singleLine="true" android:layout_toRightOf="@id/settings_theme_auto_img" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_marginEnd="16.0dp" android:layout_toEndOf="@id/settings_theme_auto_img" android:layout_alignParentEnd="true" style="@style/medium_text_style" />
+    </RelativeLayout>
+</LinearLayout>

@@ -1,0 +1,11 @@
+package com.google.firebase.crashlytics.internal.network;
+
+import java.util.Map;
+
+/* JADX INFO: loaded from: classes3.dex */
+public class HttpRequestFactory {
+    /* JADX INFO: renamed from: a */
+    public HttpGetRequest m83543a(String str, Map map) {
+        return new HttpGetRequest(str, map);
+    }
+}

@@ -1,0 +1,39 @@
+package kotlin.reflect.jvm.internal.impl.load.java.lazy.descriptors;
+
+import java.util.Collection;
+import kotlin.jvm.functions.Function1;
+import kotlin.jvm.internal.FunctionReference;
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.jvm.internal.Reflection;
+import kotlin.reflect.KDeclarationContainer;
+import kotlin.reflect.jvm.internal.impl.descriptors.SimpleFunctionDescriptor;
+import kotlin.reflect.jvm.internal.impl.name.Name;
+
+/* JADX INFO: loaded from: classes5.dex */
+/* synthetic */ class LazyJavaClassMemberScope$computeNonDeclaredFunctions$3 extends FunctionReference implements Function1<Name, Collection<? extends SimpleFunctionDescriptor>> {
+    LazyJavaClassMemberScope$computeNonDeclaredFunctions$3(Object obj) {
+        super(1, obj);
+    }
+
+    @Override // kotlin.jvm.functions.Function1
+    /* JADX INFO: renamed from: M, reason: merged with bridge method [inline-methods] */
+    public final Collection invoke(Name p2) {
+        Intrinsics.m151744j(p2, "p0");
+        return ((LazyJavaClassMemberScope) this.receiver).m153692J0(p2);
+    }
+
+    @Override // kotlin.jvm.internal.CallableReference, kotlin.reflect.KCallable
+    public final String getName() {
+        return "searchMethodsByNameWithoutBuiltinMagic";
+    }
+
+    @Override // kotlin.jvm.internal.CallableReference
+    public final KDeclarationContainer getOwner() {
+        return Reflection.m151767b(LazyJavaClassMemberScope.class);
+    }
+
+    @Override // kotlin.jvm.internal.CallableReference
+    public final String getSignature() {
+        return "searchMethodsByNameWithoutBuiltinMagic(Lorg/jetbrains/kotlin/name/Name;)Ljava/util/Collection;";
+    }
+}

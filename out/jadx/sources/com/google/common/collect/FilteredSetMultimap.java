@@ -1,0 +1,9 @@
+package com.google.common.collect;
+
+import com.google.common.annotations.GwtCompatible;
+
+/* JADX INFO: loaded from: classes14.dex */
+@GwtCompatible
+@ElementTypesAreNonnullByDefault
+interface FilteredSetMultimap<K, V> extends FilteredMultimap<K, V>, SetMultimap<K, V> {
+}

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/background" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="@color/gray_text_color" android:gravity="center_horizontal" android:padding="10.0dp" android:layout_width="match_parent" android:text="@string/sb_fb2" style="@style/small_text_style" />
+    <TextView android:id="@id/file_explorer_path_text" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:paddingBottom="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/large_text_style" />
+    <View android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" style="@style/line0_5" />
+    <androidx.recyclerview.widget.RecyclerView android:layout_gravity="center_horizontal" android:id="@id/file_explorer_list" android:layout_width="match_parent" android:layout_height="match_parent" android:listSelector="@android:color/transparent" android:divider="@null" android:dividerHeight="0.0dp" />
+</LinearLayout>

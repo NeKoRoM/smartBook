@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="match_parent" app:cardBackgroundColor="@color/dialog_background" app:contentPaddingBottom="8.0dp" app:contentPaddingLeft="12.0dp" app:contentPaddingRight="12.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp">
+        <androidx.constraintlayout.widget.ConstraintLayout android:orientation="horizontal" android:id="@id/toolbar_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/back_image" android:padding="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/ic_back" app:tint="@color/figma_inactive_icons" />
+            <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/black_text_color" android:id="@id/title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/order_and_filters" android:layout_marginStart="16.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/clear" app:layout_constraintStart_toEndOf="@id/back_image" app:layout_constraintTop_toTopOf="parent" style="@style/text_view" />
+            <TextView android:textSize="@dimen/small_text_size" android:textColor="@color/theme_color" android:id="@id/clear" android:text="@string/clear" android:layout_alignBottom="@id/title" android:layout_alignParentRight="true" android:layout_alignParentEnd="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/text_view" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="12.0dp">
+            <com.kursx.smartbook.shared.view.DropDown android:id="@id/dropDown" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="8.0dp" app:name="@string/sort" />
+            <LinearLayout android:orientation="vertical" android:id="@id/date_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="@dimen/very_small_text_size" android:textColor="@color/figma_inactive_icons" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/added_from" style="@style/text_view" />
+                <TextView android:textStyle="normal" android:textColor="@color/theme_color" android:gravity="center" android:id="@id/date" android:background="@drawable/shape_empty_button" android:layout_width="match_parent" android:layout_height="@dimen/button_height" android:layout_marginTop="4.0dp" android:layout_marginStart="8.0dp" style="@style/large_text_style" />
+            </LinearLayout>
+        </LinearLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

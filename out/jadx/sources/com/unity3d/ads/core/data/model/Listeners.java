@@ -1,0 +1,50 @@
+package com.unity3d.ads.core.data.model;
+
+import com.bytedance.sdk.component.pglcrypt.PglCryptUtils;
+import com.json.C14170v8;
+import com.unity3d.ads.UnityAds;
+import kotlin.Metadata;
+import kotlin.jvm.internal.Intrinsics;
+import org.jetbrains.annotations.NotNull;
+
+/* JADX INFO: loaded from: classes10.dex */
+@Metadata(m150670d1 = {"\u0000(\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\bf\u0018\u00002\u00020\u0001J\u0010\u0010\u0002\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u0005H\u0016J\u0018\u0010\u0006\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0007\u001a\u00020\bH\u0016J \u0010\t\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u00052\u0006\u0010\n\u001a\u00020\u000b2\u0006\u0010\f\u001a\u00020\u0005H\u0016J\u0010\u0010\r\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u0005H\u0016J\u0010\u0010\u000e\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u0005H\u0016¨\u0006\u000f"}, m150671d2 = {"Lcom/unity3d/ads/core/data/model/Listeners;", "", "onClick", "", C14170v8.f103971j, "", "onComplete", "state", "Lcom/unity3d/ads/UnityAds$UnityAdsShowCompletionState;", "onError", "error", "Lcom/unity3d/ads/UnityAds$UnityAdsShowError;", PglCryptUtils.KEY_MESSAGE, "onLeftApplication", "onStart", "unity-ads_release"}, m150672k = 1, m150673mv = {1, 8, 0}, m150675xi = 48)
+public interface Listeners {
+
+    /* JADX INFO: loaded from: classes7.dex */
+    @Metadata(m150672k = 3, m150673mv = {1, 8, 0}, m150675xi = 48)
+    public static final class DefaultImpls {
+        public static void onClick(@NotNull Listeners listeners, @NotNull String placementId) {
+            Intrinsics.m151744j(placementId, "placementId");
+        }
+
+        public static void onComplete(@NotNull Listeners listeners, @NotNull String placementId, @NotNull UnityAds.UnityAdsShowCompletionState state) {
+            Intrinsics.m151744j(placementId, "placementId");
+            Intrinsics.m151744j(state, "state");
+        }
+
+        public static void onError(@NotNull Listeners listeners, @NotNull String placementId, @NotNull UnityAds.UnityAdsShowError error, @NotNull String message) {
+            Intrinsics.m151744j(placementId, "placementId");
+            Intrinsics.m151744j(error, "error");
+            Intrinsics.m151744j(message, "message");
+        }
+
+        public static void onLeftApplication(@NotNull Listeners listeners, @NotNull String placementId) {
+            Intrinsics.m151744j(placementId, "placementId");
+        }
+
+        public static void onStart(@NotNull Listeners listeners, @NotNull String placementId) {
+            Intrinsics.m151744j(placementId, "placementId");
+        }
+    }
+
+    void onClick(@NotNull String placementId);
+
+    void onComplete(@NotNull String placementId, @NotNull UnityAds.UnityAdsShowCompletionState state);
+
+    void onError(@NotNull String placementId, @NotNull UnityAds.UnityAdsShowError error, @NotNull String message);
+
+    void onLeftApplication(@NotNull String placementId);
+
+    void onStart(@NotNull String placementId);
+}

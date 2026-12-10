@@ -1,0 +1,51 @@
+package com.google.android.gms.internal.mlkit_language_id;
+
+import com.google.firebase.encoders.FieldDescriptor;
+import com.google.firebase.encoders.ObjectEncoder;
+import java.io.IOException;
+
+/* JADX INFO: loaded from: classes12.dex */
+final class zzdr implements ObjectEncoder {
+    static final zzdr zza = new zzdr();
+    private static final FieldDescriptor zzb;
+    private static final FieldDescriptor zzc;
+    private static final FieldDescriptor zzd;
+    private static final FieldDescriptor zze;
+    private static final FieldDescriptor zzf;
+    private static final FieldDescriptor zzg;
+
+    static {
+        FieldDescriptor.Builder builderM84954a = FieldDescriptor.m84954a("landmarkMode");
+        zzah zzahVar = new zzah();
+        zzahVar.zza(1);
+        zzb = builderM84954a.m84959b(zzahVar.zzb()).m84958a();
+        FieldDescriptor.Builder builderM84954a2 = FieldDescriptor.m84954a("classificationMode");
+        zzah zzahVar2 = new zzah();
+        zzahVar2.zza(2);
+        zzc = builderM84954a2.m84959b(zzahVar2.zzb()).m84958a();
+        FieldDescriptor.Builder builderM84954a3 = FieldDescriptor.m84954a("performanceMode");
+        zzah zzahVar3 = new zzah();
+        zzahVar3.zza(3);
+        zzd = builderM84954a3.m84959b(zzahVar3.zzb()).m84958a();
+        FieldDescriptor.Builder builderM84954a4 = FieldDescriptor.m84954a("contourMode");
+        zzah zzahVar4 = new zzah();
+        zzahVar4.zza(4);
+        zze = builderM84954a4.m84959b(zzahVar4.zzb()).m84958a();
+        FieldDescriptor.Builder builderM84954a5 = FieldDescriptor.m84954a("isTrackingEnabled");
+        zzah zzahVar5 = new zzah();
+        zzahVar5.zza(5);
+        zzf = builderM84954a5.m84959b(zzahVar5.zzb()).m84958a();
+        FieldDescriptor.Builder builderM84954a6 = FieldDescriptor.m84954a("minFaceSize");
+        zzah zzahVar6 = new zzah();
+        zzahVar6.zza(6);
+        zzg = builderM84954a6.m84959b(zzahVar6.zzb()).m84958a();
+    }
+
+    private zzdr() {
+    }
+
+    @Override // com.google.firebase.encoders.ObjectEncoder
+    public final /* bridge */ /* synthetic */ void encode(Object obj, Object obj2) throws IOException {
+        throw null;
+    }
+}

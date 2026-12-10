@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingLeft="8.0dp" android:paddingRight="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="@color/strong_gray_text_color" android:padding="6.0dp" android:layout_width="wrap_content" android:text="@string/text_size" style="@style/medium_text_style" />
+    <SeekBar android:id="@id/fragment_sizes_text" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:textColor="@color/strong_gray_text_color" android:padding="6.0dp" android:layout_width="wrap_content" android:text="@string/translation_size" style="@style/medium_text_style" />
+    <SeekBar android:id="@id/fragment_sizes_translation" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:textColor="@color/strong_gray_text_color" android:id="@id/settings_colors_text_size_label" android:padding="6.0dp" android:layout_width="wrap_content" android:text="@string/buttons_size" style="@style/medium_text_style" />
+    <SeekBar android:id="@id/fragment_sizez_buttons" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:textColor="@color/strong_gray_text_color" android:id="@id/settings_spacing_label" android:padding="6.0dp" android:layout_width="wrap_content" android:text="@string/text_spacing" style="@style/medium_text_style" />
+    <SeekBar android:id="@id/fragment_spacing" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" />
+</LinearLayout>

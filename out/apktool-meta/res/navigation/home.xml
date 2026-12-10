@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/home_navigation" app:startDestination="@id/home_fragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="@string/main" android:name="com.kursx.smartbook.home.HomeFragment" android:id="@id/home_fragment" />
+    <fragment android:label="@string/dictionary" android:name="com.kursx.smartbook.dictionary.DictionaryFragment" android:id="@id/dictionary_fragment" />
+    <fragment android:label="@string/store" android:name="com.kursx.smartbook.store.StoreFragment" android:id="@id/store_fragment" />
+    <fragment android:label="@string/translator" android:name="com.kursx.smartbook.translation.translator.TranslatorFragment" android:id="@id/translator_fragment" />
+    <include app:graph="@navigation/settings" />
+    <include app:graph="@navigation/translators" />
+</navigation>

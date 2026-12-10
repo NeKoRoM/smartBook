@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/yandex_variant_root" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/yandex_variant_left_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toLeftOf="@id/yandex_variant_right_layout" android:layout_alignParentLeft="true" android:layout_toStartOf="@id/yandex_variant_right_layout" android:layout_alignParentStart="true">
+        <TextView android:textStyle="bold" android:id="@id/translation_item_word" style="@style/medium_text_style" />
+        <TextView android:textColor="@color/gray_text_color" android:id="@id/yandex_variant_pos" android:layout_marginLeft="0.0dp" android:layout_marginRight="0.0dp" style="@style/small_text_style" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/yandex_variant_right_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignBottom="@id/yandex_variant_left_layout" android:layout_alignParentRight="true" android:layout_alignParentEnd="true">
+        <TextView android:id="@id/yandex_variant_fl" android:textIsSelectable="true" style="@style/small_text_style" />
+        <TextView android:id="@id/yandex_variant_gen" android:textIsSelectable="true" style="@style/small_text_style" />
+        <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:id="@id/translation_item_sub_add" android:layout_width="20.0dp" android:layout_height="20.0dp" android:contentDescription="@string/add" app:srcCompat="@drawable/ic_add_word" />
+            <ProgressBar android:id="@id/progress" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="20.0dp" android:indeterminate="true" app:tint="@color/theme_color" />
+        </FrameLayout>
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:gravity="center_vertical" android:id="@id/update_item_edit" android:paddingRight="32.0dp" android:layout_toLeftOf="@id/update_item_check_box" android:inputType="none" android:layout_toStartOf="@id/update_item_check_box" style="@style/edit_text" />
+    <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/theme_color" android:id="@id/context" android:paddingRight="12.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toLeftOf="@id/update_item_check_box" android:layout_centerVertical="true" android:layout_toStartOf="@id/update_item_check_box" style="@style/text_view" />
+    <CheckBox android:id="@id/update_item_check_box" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_marginStart="8.0dp" android:layout_alignParentEnd="true" />
+</RelativeLayout>

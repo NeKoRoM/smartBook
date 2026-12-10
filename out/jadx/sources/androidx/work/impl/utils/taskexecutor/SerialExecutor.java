@@ -1,0 +1,9 @@
+package androidx.work.impl.utils.taskexecutor;
+
+import java.util.concurrent.Executor;
+
+/* JADX INFO: loaded from: classes3.dex */
+public interface SerialExecutor extends Executor {
+    /* JADX INFO: renamed from: p */
+    boolean mo42494p();
+}

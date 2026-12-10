@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/reverso_context_source" android:padding="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0sp" android:layout_weight="1.0" android:textIsSelectable="true" />
+    <TextView android:id="@id/reverso_context_target" android:padding="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" android:textIsSelectable="true" />
+</LinearLayout>

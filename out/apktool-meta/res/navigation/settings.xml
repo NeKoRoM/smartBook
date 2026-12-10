@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/settings_navigation" app:startDestination="@id/settings_fragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="@string/book_settings" android:name="com.kursx.smartbook.settings.booksettings.BookSettingsFragment" android:id="@id/book_settings_fragment" />
+    <fragment android:label="@string/settings" android:name="com.kursx.smartbook.settings.SettingsFragment" android:id="@id/settings_fragment">
+        <action android:id="@id/action_show_translators" app:destination="@id/translators_navigation" />
+        <action android:id="@id/action_show_advanced" app:destination="@id/destination_advanced" />
+        <action android:id="@id/action_show_pronunciation" app:destination="@id/destination_pronunciation" />
+    </fragment>
+    <include app:graph="@navigation/translators" />
+    <fragment android:label="@string/extended_settings" android:name="com.kursx.smartbook.settings.advanced.AdvancedSettingsFragment" android:id="@id/destination_advanced" />
+    <fragment android:label="@string/settings_speech" android:name="com.kursx.smartbook.settings.pronunciation.PronunciationInnerFragment" android:id="@id/destination_pronunciation" />
+</navigation>

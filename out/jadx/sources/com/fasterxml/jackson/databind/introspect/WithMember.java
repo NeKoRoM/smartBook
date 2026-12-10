@@ -1,0 +1,5 @@
+package com.fasterxml.jackson.databind.introspect;
+
+/* JADX INFO: loaded from: classes5.dex */
+public interface WithMember<T> {
+}

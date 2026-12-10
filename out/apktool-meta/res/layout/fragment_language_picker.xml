@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardBackgroundColor="@color/dialog_background" app:contentPaddingBottom="8.0dp" app:contentPaddingLeft="8.0dp" app:contentPaddingRight="8.0dp" app:contentPaddingTop="4.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <FrameLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+            <EditText android:id="@id/edit" android:layout_width="match_parent" android:layout_height="wrap_content" android:drawablePadding="8.0dp" android:paddingEnd="64.0dp" app:drawableStartCompat="@drawable/ic_search" />
+            <TextView android:textColor="@color/theme_color" android:layout_gravity="end|center" android:id="@id/cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cancel" android:paddingEnd="4.0dp" style="@style/medium_text_style" />
+        </FrameLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

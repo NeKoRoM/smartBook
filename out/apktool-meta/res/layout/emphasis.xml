@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <EditText android:gravity="center" android:id="@id/emphasis_token" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Token (https://morpher.ru/my/token.aspx)" />
+    <Button android:id="@id/emphasis_download" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/download" style="@style/empty_button" />
+    <Button android:id="@id/emphasis_edit" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/edit" style="@style/empty_button" />
+    <Button android:id="@id/emphasis_delete" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/delete" style="@style/empty_button" />
+    <Button android:id="@id/emphasis_back" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/cancel" style="@style/empty_button" />
+</LinearLayout>

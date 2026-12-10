@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/background" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/appbar" android:layout_width="0.0dp" android:layout_height="wrap_content" app:elevation="0.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:layout_width="match_parent" android:layout_height="@dimen/toolbar_height" app:layout_behavior="@string/appbar_scrolling_view_behavior" app:navigationIcon="@drawable/ic_back" app:title="@string/extended_settings" />
+        <View style="@style/line0_5" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <FrameLayout android:id="@id/page_mode" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:paddingHorizontal="16.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/appbar" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/settings_list" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:paddingBottom="16.0dp" android:layout_width="0.0dp" android:layout_height="0.0dp" android:paddingHorizontal="16.0dp" app:layout_constraintBottom_toTopOf="@id/drops" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/page_mode" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/drops" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_margin="16.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent">
+        <com.kursx.smartbook.shared.view.DropDown android:id="@id/region" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" app:name="@string/region" />
+        <View android:layout_width="8.0dp" android:layout_height="0.0dp" />
+        <com.kursx.smartbook.shared.view.DropDown android:id="@id/server" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" app:name="@string/server" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

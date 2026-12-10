@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/action_search" android:title="@string/search" app:actionViewClass="androidx.appcompat.widget.SearchView" app:color="@color/menu_button_color" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_dictionary_settings" android:id="@id/dictionary_settings" android:title="@string/settings" app:showAsAction="always" />
+    <item android:id="@id/delete_all" android:title="@string/clear" app:color="@color/menu_button_color" app:showAsAction="never" />
+</menu>

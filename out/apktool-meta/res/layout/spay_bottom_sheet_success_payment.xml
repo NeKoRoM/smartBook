@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/spay_fl_success_order" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/spay_success_payment_sheet_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.fragment.app.FragmentContainerView android:layout_width="match_parent" android:layout_height="match_parent" />
+    <androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spay_content_top_margin_success_bottom_sheet">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_horizontal" android:id="@id/success_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spay_large_margin" android:src="@drawable/spay_ic_success" />
+        <androidx.appcompat.widget.AppCompatTextView android:layout_gravity="center" android:id="@id/spay_tv_success" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/spay_success_payment_text" style="@style/SpayBottomSheet.MainTextStyle" />
+    </androidx.appcompat.widget.LinearLayoutCompat>
+    <include layout="@layout/spay_swipe_indicator" />
+</FrameLayout>

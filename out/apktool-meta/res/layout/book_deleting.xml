@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/dialog_background" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="@color/theme_color" android:layout_gravity="center_horizontal" android:padding="10.0dp" android:text="@string/delete_book" style="@style/large_text_style" />
+    <CheckBox android:textColor="@color/strong_gray_text_color" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/book_deleting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/delete_bookmarks" />
+</LinearLayout>

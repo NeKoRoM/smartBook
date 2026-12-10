@@ -1,0 +1,139 @@
+package com.applovin.impl.sdk.nativeAd;
+
+import android.annotation.SuppressLint;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.Path;
+import android.graphics.PointF;
+import android.graphics.RectF;
+import android.view.View;
+import com.applovin.impl.AbstractC5118t3;
+import com.applovin.sdk.AppLovinSdkUtils;
+import com.applovin.sdk.C5388R;
+import java.util.ArrayList;
+import java.util.List;
+
+/* JADX INFO: loaded from: classes3.dex */
+@SuppressLint({"ViewConstructor"})
+public class AppLovinStarRatingView extends View {
+    private static final int DEFAULT_PADDING_DP = 2;
+    private static final float DEFAULT_STROKE_WIDTH = 0.5f;
+    private static final int DEFAULT_TOTAL_NUMBER_OF_STARS = 5;
+    private static final float INTERNAL_ANGLE_OF_PENTAGON_RADIANS = 1.8849556f;
+    private static final float SUM_OF_CENTRAL_ANGLES_IN_CIRCLE_RADIANS = 6.2831855f;
+    private static final float TWELVE_OCLOCK_POSITION_RADIANS = 4.712389f;
+    private static final Paint emptyStarPaint = new Paint(1);
+    private static final Paint filledStarPaint = new Paint(1);
+    private final float interStarsSpacingDp;
+    private final float paddingDp;
+    private float sideLength;
+    private final Double starRating;
+
+    public AppLovinStarRatingView(Double d3, Context context) {
+        super(context);
+        this.starRating = d3;
+        this.paddingDp = AppLovinSdkUtils.dpToPx(context, 2);
+        this.interStarsSpacingDp = AppLovinSdkUtils.dpToPx(context, 2);
+        setupPaints();
+    }
+
+    private void drawEmptyStars(Canvas canvas, Path path) {
+        canvas.drawPath(path, emptyStarPaint);
+    }
+
+    private void drawFilledStars(Canvas canvas, Path path) {
+        if (this.starRating.doubleValue() == 0.0d) {
+            return;
+        }
+        float fRoundUpToNearestHalfInt = (float) roundUpToNearestHalfInt(this.starRating.doubleValue());
+        float f3 = fRoundUpToNearestHalfInt / 5.0f;
+        float fCeil = (float) (((double) this.paddingDp) + (Math.ceil(fRoundUpToNearestHalfInt - 1.0f) * ((double) this.interStarsSpacingDp)));
+        canvas.clipPath(path);
+        canvas.drawRect(new RectF(0.0f, 0.0f, fCeil + (f3 * 5.0f * this.sideLength), getHeight()), filledStarPaint);
+    }
+
+    private Path getCombinedPathForAllStarsWithSide(float f3) {
+        PointF pointF = new PointF(0.0f, this.paddingDp);
+        float f4 = pointF.x + this.paddingDp;
+        Path path = new Path();
+        for (int i3 = 0; i3 < 5; i3++) {
+            float f5 = pointF.y;
+            Path starPath = getStarPath(new RectF(f4, f5, f4 + f3, f5 + f3));
+            f4 += this.interStarsSpacingDp + f3;
+            path.addPath(starPath);
+        }
+        return path;
+    }
+
+    private static float getDistanceBetweenPoints(PointF pointF, PointF pointF2) {
+        return (float) Math.sqrt(Math.pow(pointF.x - pointF2.x, 2.0d) + Math.pow(pointF.y - pointF2.y, 2.0d));
+    }
+
+    private static PointF getMidpointBetweenPoints(PointF pointF, PointF pointF2) {
+        return new PointF((float) (((double) pointF.x) + (((double) (pointF2.x - pointF.x)) * 0.5d)), (float) (((double) pointF.y) + (((double) (pointF2.y - pointF.y)) * 0.5d)));
+    }
+
+    private Path getStarPath(RectF rectF) {
+        PointF pointF = new PointF(rectF.centerX(), rectF.centerY());
+        List<PointF> starPointsOnACircle = getStarPointsOnACircle(pointF, (float) (((double) rectF.width()) * 0.5d), TWELVE_OCLOCK_POSITION_RADIANS);
+        PointF pointF2 = starPointsOnACircle.get(0);
+        PointF midpointBetweenPoints = getMidpointBetweenPoints(pointF2, starPointsOnACircle.get(1));
+        List<PointF> starPointsOnACircle2 = getStarPointsOnACircle(pointF, getDistanceBetweenPoints(pointF, midpointBetweenPoints) - ((float) (((double) getDistanceBetweenPoints(pointF2, midpointBetweenPoints)) / Math.tan(0.9424778f))), 5.340708f);
+        Path path = new Path();
+        path.moveTo(pointF2.x, pointF2.y);
+        for (int i3 = 0; i3 < 5; i3++) {
+            PointF pointF3 = starPointsOnACircle.get(i3);
+            PointF pointF4 = starPointsOnACircle2.get(i3);
+            path.lineTo(pointF3.x, pointF3.y);
+            path.lineTo(pointF4.x, pointF4.y);
+        }
+        path.close();
+        return path;
+    }
+
+    private List<PointF> getStarPointsOnACircle(PointF pointF, float f3, float f4) {
+        float f5 = SUM_OF_CENTRAL_ANGLES_IN_CIRCLE_RADIANS / 5;
+        ArrayList arrayList = new ArrayList(5);
+        for (int i3 = 0; i3 < 5; i3++) {
+            double d3 = f3;
+            double d4 = f4;
+            arrayList.add(new PointF((float) (((double) pointF.x) + (Math.cos(d4) * d3)), (float) (((double) pointF.y) + (d3 * Math.sin(d4)))));
+            f4 += f5;
+        }
+        return arrayList;
+    }
+
+    private double getTotalHorizontalSpacing() {
+        return (this.paddingDp * 2.0f) + (this.interStarsSpacingDp * 4.0f);
+    }
+
+    private double roundUpToNearestHalfInt(double d3) {
+        return Math.ceil(d3 * 2.0d) / 2.0d;
+    }
+
+    private void setupPaints() {
+        Paint paint = emptyStarPaint;
+        paint.setColor(AbstractC5118t3.m52562a(C5388R.color.applovin_sdk_starColor, getContext()));
+        paint.setStyle(Paint.Style.STROKE);
+        paint.setStrokeWidth(DEFAULT_STROKE_WIDTH);
+        Paint paint2 = filledStarPaint;
+        paint2.setColor(AbstractC5118t3.m52562a(C5388R.color.applovin_sdk_starColor, getContext()));
+        paint2.setStyle(Paint.Style.FILL);
+    }
+
+    @Override // android.view.View
+    protected void onDraw(Canvas canvas) {
+        if (this.starRating == null) {
+            return;
+        }
+        float fMin = (float) Math.min((((double) getWidth()) - getTotalHorizontalSpacing()) / 5.0d, getHeight() - (this.paddingDp * 2.0f));
+        this.sideLength = fMin;
+        if (fMin <= 0.0f) {
+            return;
+        }
+        Path combinedPathForAllStarsWithSide = getCombinedPathForAllStarsWithSide(fMin);
+        drawEmptyStars(canvas, combinedPathForAllStarsWithSide);
+        drawFilledStars(canvas, combinedPathForAllStarsWithSide);
+    }
+}

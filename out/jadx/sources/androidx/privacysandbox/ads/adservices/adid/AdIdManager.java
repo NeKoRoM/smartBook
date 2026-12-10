@@ -1,0 +1,100 @@
+package androidx.privacysandbox.ads.adservices.adid;
+
+import android.annotation.SuppressLint;
+import androidx.annotation.DoNotInline;
+import androidx.annotation.RequiresExtension;
+import androidx.annotation.RequiresPermission;
+import androidx.core.os.OutcomeReceiverKt;
+import com.json.C13371cr;
+import com.mbridge.msdk.foundation.download.core.DownloadCommon;
+import kotlin.Metadata;
+import kotlin.ResultKt;
+import kotlin.coroutines.Continuation;
+import kotlin.coroutines.intrinsics.IntrinsicsKt;
+import kotlin.coroutines.jvm.internal.DebugProbesKt;
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.jvm.internal.SourceDebugExtension;
+import kotlinx.coroutines.CancellableContinuationImpl;
+import org.jetbrains.annotations.NotNull;
+import org.jetbrains.annotations.Nullable;
+
+/* JADX INFO: loaded from: classes3.dex */
+@Metadata(m150670d1 = {"\u0000\u0010\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0018\u0002\n\u0002\b\u0005\b&\u0018\u0000 \u00032\u00020\u0001:\u0002\u0005\u0006J\u0013\u0010\u0003\u001a\u00020\u0002H§@ø\u0001\u0000¢\u0006\u0004\b\u0003\u0010\u0004\u0082\u0002\u0004\n\u0002\b\u0019¨\u0006\u0007"}, m150671d2 = {"Landroidx/privacysandbox/ads/adservices/adid/AdIdManager;", "", "Landroidx/privacysandbox/ads/adservices/adid/AdId;", "a", "(Lkotlin/coroutines/Continuation;)Ljava/lang/Object;", "Api33Ext4Impl", "Companion", "ads-adservices_release"}, m150672k = 1, m150673mv = {1, 8, 0}, m150675xi = 48)
+public abstract class AdIdManager {
+
+    /* JADX INFO: Access modifiers changed from: private */
+    /* JADX INFO: loaded from: classes4.dex */
+    @Metadata(m150670d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0004\b\u0003\u0018\u00002\u00020\u0001J\u0013\u0010\u0003\u001a\u00020\u0002H\u0083@ø\u0001\u0000¢\u0006\u0004\b\u0003\u0010\u0004J\u0017\u0010\u0007\u001a\u00020\u00062\u0006\u0010\u0005\u001a\u00020\u0002H\u0002¢\u0006\u0004\b\u0007\u0010\bJ\u0013\u0010\t\u001a\u00020\u0006H\u0097@ø\u0001\u0000¢\u0006\u0004\b\t\u0010\u0004R\u0014\u0010\r\u001a\u00020\n8\u0002X\u0082\u0004¢\u0006\u0006\n\u0004\b\u000b\u0010\f\u0082\u0002\u0004\n\u0002\b\u0019¨\u0006\u000e"}, m150671d2 = {"Landroidx/privacysandbox/ads/adservices/adid/AdIdManager$Api33Ext4Impl;", "Landroidx/privacysandbox/ads/adservices/adid/AdIdManager;", "Landroid/adservices/adid/AdId;", DownloadCommon.DOWNLOAD_REPORT_FIND_FILE_RESULT_VALUE_D, "(Lkotlin/coroutines/Continuation;)Ljava/lang/Object;", C13371cr.f99728n, "Landroidx/privacysandbox/ads/adservices/adid/AdId;", "c", "(Landroid/adservices/adid/AdId;)Landroidx/privacysandbox/ads/adservices/adid/AdId;", "a", "Landroid/adservices/adid/AdIdManager;", DownloadCommon.DOWNLOAD_REPORT_FIND_FILE_RESULT_VALUE_B, "Landroid/adservices/adid/AdIdManager;", "mAdIdManager", "ads-adservices_release"}, m150672k = 1, m150673mv = {1, 8, 0}, m150675xi = 48)
+    @SuppressLint({"ClassVerificationFailure", "NewApi"})
+    @RequiresExtension
+    @SourceDebugExtension
+    static final class Api33Ext4Impl extends AdIdManager {
+
+        /* JADX INFO: renamed from: b, reason: from kotlin metadata */
+        private final android.adservices.adid.AdIdManager mAdIdManager;
+
+        /* JADX INFO: renamed from: c */
+        private final AdId m39192c(android.adservices.adid.AdId response) {
+            String adId = response.getAdId();
+            Intrinsics.m151743i(adId, "response.adId");
+            return new AdId(adId, response.isLimitAdTrackingEnabled());
+        }
+
+        /* JADX INFO: renamed from: d */
+        private final Object m39193d(Continuation continuation) {
+            CancellableContinuationImpl cancellableContinuationImpl = new CancellableContinuationImpl(IntrinsicsKt.m151429c(continuation), 1);
+            cancellableContinuationImpl.m158328C();
+            this.mAdIdManager.getAdId(new ExecutorC3173e(), OutcomeReceiverKt.m27458a(cancellableContinuationImpl));
+            Object objM158345v = cancellableContinuationImpl.m158345v();
+            if (objM158345v == IntrinsicsKt.m151432f()) {
+                DebugProbesKt.m151451c(continuation);
+            }
+            return objM158345v;
+        }
+
+        /* JADX WARN: Code duplicated, block: B:7:0x0013  */
+        @Override // androidx.privacysandbox.ads.adservices.adid.AdIdManager
+        @RequiresPermission
+        @DoNotInline
+        @Nullable
+        /* JADX INFO: renamed from: a */
+        public Object mo39190a(@NotNull Continuation<? super AdId> continuation) {
+            AdIdManager$Api33Ext4Impl$getAdId$1 adIdManager$Api33Ext4Impl$getAdId$1;
+            Api33Ext4Impl api33Ext4Impl;
+            if (continuation instanceof AdIdManager$Api33Ext4Impl$getAdId$1) {
+                adIdManager$Api33Ext4Impl$getAdId$1 = (AdIdManager$Api33Ext4Impl$getAdId$1) continuation;
+                int i3 = adIdManager$Api33Ext4Impl$getAdId$1.f46205o;
+                if ((i3 & Integer.MIN_VALUE) != 0) {
+                    adIdManager$Api33Ext4Impl$getAdId$1.f46205o = i3 - Integer.MIN_VALUE;
+                } else {
+                    adIdManager$Api33Ext4Impl$getAdId$1 = new AdIdManager$Api33Ext4Impl$getAdId$1(this, continuation);
+                }
+            } else {
+                adIdManager$Api33Ext4Impl$getAdId$1 = new AdIdManager$Api33Ext4Impl$getAdId$1(this, continuation);
+            }
+            Object objM39193d = adIdManager$Api33Ext4Impl$getAdId$1.f46203m;
+            Object objF = IntrinsicsKt.m151432f();
+            int i4 = adIdManager$Api33Ext4Impl$getAdId$1.f46205o;
+            if (i4 == 0) {
+                ResultKt.m150695b(objM39193d);
+                adIdManager$Api33Ext4Impl$getAdId$1.f46202l = this;
+                adIdManager$Api33Ext4Impl$getAdId$1.f46205o = 1;
+                objM39193d = m39193d(adIdManager$Api33Ext4Impl$getAdId$1);
+                if (objM39193d == objF) {
+                    return objF;
+                }
+                api33Ext4Impl = this;
+            } else {
+                if (i4 != 1) {
+                    throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+                }
+                api33Ext4Impl = (Api33Ext4Impl) adIdManager$Api33Ext4Impl$getAdId$1.f46202l;
+                ResultKt.m150695b(objM39193d);
+            }
+            return api33Ext4Impl.m39192c(AbstractC3169a.m39194a(objM39193d));
+        }
+    }
+
+    /* JADX INFO: renamed from: a */
+    public abstract Object mo39190a(Continuation continuation);
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:contentPadding="4.0dp" app:strokeColor="@color/line" app:strokeWidth="1.0px"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="bottom" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.fragment.app.FragmentContainerView android:name="com.kursx.smartbook.settings.reader.BrightnessFragment" android:id="@id/brightness" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" />
+        <com.kursx.smartbook.shared.view.DropDown android:id="@id/translation_language" android:paddingLeft="8.0dp" android:paddingRight="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" app:name="@string/translation_language" />
+        <FrameLayout android:id="@id/settings_theme_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginRight="8.0dp">
+            <include layout="@layout/include_theme" />
+        </FrameLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/settings_list" android:paddingTop="16.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginRight="8.0dp" />
+        <Button android:id="@id/quick_settings_ads" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="8.0dp" android:text="@string/disable_ads_for_today" style="@style/blue_button" />
+        <ProgressBar android:layout_gravity="center_horizontal" android:id="@id/progress" android:padding="8.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:indeterminate="true" style="@style/elevation4" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

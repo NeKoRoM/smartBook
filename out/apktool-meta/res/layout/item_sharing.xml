@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="6.0dp" app:cardUseCompatPadding="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_horizontal" android:id="@id/image" android:layout_width="32.0dp" android:layout_height="32.0dp" />
+        <TextView android:textColor="@color/strong_gray_text_color" android:ellipsize="marquee" android:gravity="center_horizontal" android:id="@id/name" android:padding="4.0dp" android:layout_width="match_parent" android:singleLine="true" style="@style/small_text_style" />
+        <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ProgressBar android:textColor="@color/white" android:id="@id/progress" android:layout_width="match_parent" android:layout_height="@dimen/edit_text_height" android:max="3" android:progressDrawable="@drawable/shape_sharing_progress" android:text="@string/reverso_context" style="@style/Widget.AppCompat.ProgressBar.Horizontal" />
+            <TextView android:textSize="18.0sp" android:textColor="@color/white" android:layout_gravity="center" android:id="@id/label" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/text_view" />
+        </FrameLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

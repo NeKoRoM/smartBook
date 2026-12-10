@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.kursx.smartbook.shared.view.SwipeBackLayout android:id="@id/bottom_activity_root" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/bottom_activity_layout" android:paddingLeft="16.0dp" android:paddingTop="4.0dp" android:paddingRight="16.0dp" android:paddingBottom="16.0dp" android:layout_marginBottom="-16.0dp" android:layout_alignParentBottom="true" style="@style/bottom_layout" />
+    </com.kursx.smartbook.shared.view.SwipeBackLayout>
+</FrameLayout>

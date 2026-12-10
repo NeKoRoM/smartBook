@@ -1,0 +1,13 @@
+package com.arkivanov.decompose;
+
+import com.arkivanov.essenty.backhandler.BackHandlerOwner;
+import com.arkivanov.essenty.instancekeeper.InstanceKeeperOwner;
+import com.arkivanov.essenty.lifecycle.LifecycleOwner;
+import com.arkivanov.essenty.statekeeper.StateKeeperOwner;
+import com.google.android.gms.ads.RequestConfiguration;
+import kotlin.Metadata;
+
+/* JADX INFO: loaded from: classes12.dex */
+@Metadata(m150670d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\bf\u0018\u0000*\n\b\u0000\u0010\u0001 \u0001*\u00020\u00022\u00020\u00032\u00020\u00042\u00020\u00052\u00020\u00062\b\u0012\u0004\u0012\u0002H\u00010\u0007¨\u0006\b"}, m150671d2 = {"Lcom/arkivanov/decompose/GenericComponentContext;", RequestConfiguration.MAX_AD_CONTENT_RATING_T, "", "Lcom/arkivanov/essenty/lifecycle/LifecycleOwner;", "Lcom/arkivanov/essenty/statekeeper/StateKeeperOwner;", "Lcom/arkivanov/essenty/instancekeeper/InstanceKeeperOwner;", "Lcom/arkivanov/essenty/backhandler/BackHandlerOwner;", "Lcom/arkivanov/decompose/ComponentContextFactoryOwner;", "decompose_release"}, m150672k = 1, m150673mv = {1, 9, 0}, m150675xi = 48)
+public interface GenericComponentContext<T> extends LifecycleOwner, StateKeeperOwner, InstanceKeeperOwner, BackHandlerOwner, ComponentContextFactoryOwner<T> {
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.kursx.smartbook.shared.view.SwipeLayout android:id="@id/swipe" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/remove" android:layout_width="80.0dp" android:layout_height="match_parent">
+        <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@string/delete" app:srcCompat="@drawable/ic_delete" />
+    </FrameLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:baselineAligned="false">
+            <RelativeLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="vertical" android:paddingLeft="4.0dp" android:paddingRight="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.2">
+                <TextView android:id="@id/language" android:layout_marginRight="14.0dp" android:text="En" android:layout_alignTop="@id/word" android:layout_marginEnd="14.0dp" style="@style/small_text_style" />
+                <TextView android:textSize="16.0sp" android:textColor="@color/strong_gray_text_color" android:id="@id/word" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="0.0dp" android:maxLines="1" android:layout_toRightOf="@id/language" android:layout_toEndOf="@id/language" style="@style/medium_text_style" />
+                <TextView android:textSize="16.0sp" android:textColor="@color/gray_text_color" android:ellipsize="end" android:id="@id/pos" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/verb" android:singleLine="true" android:layout_toRightOf="@id/language" android:layout_below="@id/word" android:layout_toEndOf="@id/language" style="@style/small_text_style" />
+            </RelativeLayout>
+            <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="5.0dp" android:paddingRight="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textColor="@color/strong_gray_text_color" android:id="@id/translation" style="@style/small_text_style" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</com.kursx.smartbook.shared.view.SwipeLayout>

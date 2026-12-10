@@ -1,0 +1,168 @@
+package com.fasterxml.jackson.databind.jsontype.impl;
+
+import com.fasterxml.jackson.databind.BeanDescription;
+import com.fasterxml.jackson.databind.DeserializationContext;
+import com.fasterxml.jackson.databind.JavaType;
+import com.fasterxml.jackson.databind.exc.InvalidDefinitionException;
+import java.util.Collections;
+import java.util.HashSet;
+import java.util.Set;
+
+/* JADX INFO: loaded from: classes11.dex */
+public class SubTypeValidator {
+
+    /* JADX INFO: renamed from: b */
+    protected static final Set f71072b;
+
+    /* JADX INFO: renamed from: c */
+    private static final SubTypeValidator f71073c;
+
+    /* JADX INFO: renamed from: a */
+    protected Set f71074a = f71072b;
+
+    static {
+        HashSet hashSet = new HashSet();
+        hashSet.add("org.apache.commons.collections.functors.InvokerTransformer");
+        hashSet.add("org.apache.commons.collections.functors.InstantiateTransformer");
+        hashSet.add("org.apache.commons.collections4.functors.InvokerTransformer");
+        hashSet.add("org.apache.commons.collections4.functors.InstantiateTransformer");
+        hashSet.add("org.codehaus.groovy.runtime.ConvertedClosure");
+        hashSet.add("org.codehaus.groovy.runtime.MethodClosure");
+        hashSet.add("org.springframework.beans.factory.ObjectFactory");
+        hashSet.add("com.sun.org.apache.xalan.internal.xsltc.trax.TemplatesImpl");
+        hashSet.add("org.apache.xalan.xsltc.trax.TemplatesImpl");
+        hashSet.add("com.sun.rowset.JdbcRowSetImpl");
+        hashSet.add("java.util.logging.FileHandler");
+        hashSet.add("java.rmi.server.UnicastRemoteObject");
+        hashSet.add("org.springframework.beans.factory.config.PropertyPathFactoryBean");
+        hashSet.add("org.springframework.aop.config.MethodLocatingFactoryBean");
+        hashSet.add("org.springframework.beans.factory.config.BeanReferenceFactoryBean");
+        hashSet.add("org.apache.tomcat.dbcp.dbcp2.BasicDataSource");
+        hashSet.add("com.sun.org.apache.bcel.internal.util.ClassLoader");
+        hashSet.add("org.hibernate.jmx.StatisticsService");
+        hashSet.add("org.apache.ibatis.datasource.jndi.JndiDataSourceFactory");
+        hashSet.add("org.apache.ibatis.parsing.XPathParser");
+        hashSet.add("jodd.db.connection.DataSourceConnectionProvider");
+        hashSet.add("oracle.jdbc.connector.OracleManagedConnectionFactory");
+        hashSet.add("oracle.jdbc.rowset.OracleJDBCRowSet");
+        hashSet.add("org.slf4j.ext.EventData");
+        hashSet.add("flex.messaging.util.concurrent.AsynchBeansWorkManagerExecutor");
+        hashSet.add("com.sun.deploy.security.ruleset.DRSHelper");
+        hashSet.add("org.apache.axis2.jaxws.spi.handler.HandlerResolverImpl");
+        hashSet.add("org.jboss.util.propertyeditor.DocumentEditor");
+        hashSet.add("org.apache.openjpa.ee.RegistryManagedRuntime");
+        hashSet.add("org.apache.openjpa.ee.JNDIManagedRuntime");
+        hashSet.add("org.apache.openjpa.ee.WASRegistryManagedRuntime");
+        hashSet.add("org.apache.axis2.transport.jms.JMSOutTransportInfo");
+        hashSet.add("com.mysql.cj.jdbc.admin.MiniAdmin");
+        hashSet.add("ch.qos.logback.core.db.DriverManagerConnectionSource");
+        hashSet.add("org.jdom.transform.XSLTransformer");
+        hashSet.add("org.jdom2.transform.XSLTransformer");
+        hashSet.add("net.sf.ehcache.transaction.manager.DefaultTransactionManagerLookup");
+        hashSet.add("net.sf.ehcache.hibernate.EhcacheJtaTransactionManagerLookup");
+        hashSet.add("ch.qos.logback.core.db.JNDIConnectionSource");
+        hashSet.add("com.zaxxer.hikari.HikariConfig");
+        hashSet.add("com.zaxxer.hikari.HikariDataSource");
+        hashSet.add("org.apache.cxf.jaxrs.provider.XSLTJaxbProvider");
+        hashSet.add("org.apache.commons.configuration.JNDIConfiguration");
+        hashSet.add("org.apache.commons.configuration2.JNDIConfiguration");
+        hashSet.add("org.apache.xalan.lib.sql.JNDIConnectionPool");
+        hashSet.add("com.sun.org.apache.xalan.internal.lib.sql.JNDIConnectionPool");
+        hashSet.add("org.apache.commons.dbcp.cpdsadapter.DriverAdapterCPDS");
+        hashSet.add("org.apache.commons.dbcp.datasources.PerUserPoolDataSource");
+        hashSet.add("org.apache.commons.dbcp.datasources.SharedPoolDataSource");
+        hashSet.add("com.p6spy.engine.spy.P6DataSource");
+        hashSet.add("org.apache.log4j.receivers.db.DriverManagerConnectionSource");
+        hashSet.add("org.apache.log4j.receivers.db.JNDIConnectionSource");
+        hashSet.add("net.sf.ehcache.transaction.manager.selector.GenericJndiSelector");
+        hashSet.add("net.sf.ehcache.transaction.manager.selector.GlassfishSelector");
+        hashSet.add("org.apache.xbean.propertyeditor.JndiConverter");
+        hashSet.add("org.apache.hadoop.shaded.com.zaxxer.hikari.HikariConfig");
+        hashSet.add("com.ibatis.sqlmap.engine.transaction.jta.JtaTransactionConfig");
+        hashSet.add("br.com.anteros.dbcp.AnterosDBCPConfig");
+        hashSet.add("br.com.anteros.dbcp.AnterosDBCPDataSource");
+        hashSet.add("javax.swing.JEditorPane");
+        hashSet.add("javax.swing.JTextPane");
+        hashSet.add("org.apache.shiro.realm.jndi.JndiRealmFactory");
+        hashSet.add("org.apache.shiro.jndi.JndiObjectFactory");
+        hashSet.add("org.apache.ignite.cache.jta.jndi.CacheJndiTmLookup");
+        hashSet.add("org.apache.ignite.cache.jta.jndi.CacheJndiTmFactory");
+        hashSet.add("org.quartz.utils.JNDIConnectionProvider");
+        hashSet.add("org.apache.aries.transaction.jms.internal.XaPooledConnectionFactory");
+        hashSet.add("org.apache.aries.transaction.jms.RecoverablePooledConnectionFactory");
+        hashSet.add("com.caucho.config.types.ResourceRef");
+        hashSet.add("org.aoju.bus.proxy.provider.RmiProvider");
+        hashSet.add("org.aoju.bus.proxy.provider.remoting.RmiProvider");
+        hashSet.add("org.apache.activemq.ActiveMQConnectionFactory");
+        hashSet.add("org.apache.activemq.ActiveMQXAConnectionFactory");
+        hashSet.add("org.apache.activemq.spring.ActiveMQConnectionFactory");
+        hashSet.add("org.apache.activemq.spring.ActiveMQXAConnectionFactory");
+        hashSet.add("org.apache.activemq.pool.JcaPooledConnectionFactory");
+        hashSet.add("org.apache.activemq.pool.PooledConnectionFactory");
+        hashSet.add("org.apache.activemq.pool.XaPooledConnectionFactory");
+        hashSet.add("org.apache.activemq.jms.pool.XaPooledConnectionFactory");
+        hashSet.add("org.apache.activemq.jms.pool.JcaPooledConnectionFactory");
+        hashSet.add("org.apache.commons.proxy.provider.remoting.RmiProvider");
+        hashSet.add("org.apache.commons.jelly.impl.Embedded");
+        hashSet.add("oadd.org.apache.xalan.lib.sql.JNDIConnectionPool");
+        hashSet.add("oadd.org.apache.commons.dbcp.cpdsadapter.DriverAdapterCPDS");
+        hashSet.add("oadd.org.apache.commons.dbcp.datasources.PerUserPoolDataSource");
+        hashSet.add("oadd.org.apache.commons.dbcp.datasources.SharedPoolDataSource");
+        hashSet.add("oracle.jms.AQjmsQueueConnectionFactory");
+        hashSet.add("oracle.jms.AQjmsXATopicConnectionFactory");
+        hashSet.add("oracle.jms.AQjmsTopicConnectionFactory");
+        hashSet.add("oracle.jms.AQjmsXAQueueConnectionFactory");
+        hashSet.add("oracle.jms.AQjmsXAConnectionFactory");
+        hashSet.add("org.jsecurity.realm.jndi.JndiRealmFactory");
+        hashSet.add("com.pastdev.httpcomponents.configuration.JndiConfiguration");
+        hashSet.add("com.nqadmin.rowset.JdbcRowSetImpl");
+        hashSet.add("org.arrah.framework.rdbms.UpdatableJdbcRowsetImpl");
+        hashSet.add("org.apache.commons.dbcp2.datasources.PerUserPoolDataSource");
+        hashSet.add("org.apache.commons.dbcp2.datasources.SharedPoolDataSource");
+        hashSet.add("org.apache.commons.dbcp2.cpdsadapter.DriverAdapterCPDS");
+        hashSet.add("com.newrelic.agent.deps.ch.qos.logback.core.db.JNDIConnectionSource");
+        hashSet.add("com.newrelic.agent.deps.ch.qos.logback.core.db.DriverManagerConnectionSource");
+        hashSet.add("org.apache.tomcat.dbcp.dbcp.cpdsadapter.DriverAdapterCPDS");
+        hashSet.add("org.apache.tomcat.dbcp.dbcp.datasources.PerUserPoolDataSource");
+        hashSet.add("org.apache.tomcat.dbcp.dbcp.datasources.SharedPoolDataSource");
+        hashSet.add("org.apache.tomcat.dbcp.dbcp2.cpdsadapter.DriverAdapterCPDS");
+        hashSet.add("org.apache.tomcat.dbcp.dbcp2.datasources.PerUserPoolDataSource");
+        hashSet.add("org.apache.tomcat.dbcp.dbcp2.datasources.SharedPoolDataSource");
+        hashSet.add("com.oracle.wls.shaded.org.apache.xalan.lib.sql.JNDIConnectionPool");
+        hashSet.add("org.docx4j.org.apache.xalan.lib.sql.JNDIConnectionPool");
+        f71072b = Collections.unmodifiableSet(hashSet);
+        f71073c = new SubTypeValidator();
+    }
+
+    protected SubTypeValidator() {
+    }
+
+    /* JADX INFO: renamed from: a */
+    public static SubTypeValidator m64843a() {
+        return f71073c;
+    }
+
+    /* JADX INFO: renamed from: b */
+    public void m64844b(DeserializationContext deserializationContext, JavaType javaType, BeanDescription beanDescription) throws InvalidDefinitionException {
+        Class clsM63133s = javaType.m63133s();
+        String name = clsM63133s.getName();
+        if (!this.f71074a.contains(name)) {
+            if (clsM63133s.isInterface()) {
+                return;
+            }
+            if (name.startsWith("org.springframework.")) {
+                while (clsM63133s != null && clsM63133s != Object.class) {
+                    String simpleName = clsM63133s.getSimpleName();
+                    if (!"AbstractPointcutAdvisor".equals(simpleName) && !"AbstractApplicationContext".equals(simpleName)) {
+                        clsM63133s = clsM63133s.getSuperclass();
+                    }
+                }
+                return;
+            }
+            if (!name.startsWith("com.mchange.v2.c3p0.") || !name.endsWith("DataSource")) {
+                return;
+            }
+        }
+        deserializationContext.m63022F0(beanDescription, "Illegal type (%s) to deserialize: prevented for security reasons", name);
+    }
+}

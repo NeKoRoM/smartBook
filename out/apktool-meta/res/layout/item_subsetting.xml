@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/clickable_ripple"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textColor="@color/black_text_color" android:id="@id/sub_settings_label" android:layout_toLeftOf="@id/settings_img" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:paddingEnd="16.0dp" android:layout_toStartOf="@id/settings_img" android:layout_alignParentStart="true" style="@style/medium_text_style" />
+    <ImageView android:id="@id/settings_img" android:layout_width="wrap_content" android:layout_height="40.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" app:srcCompat="@drawable/ic_action_next_item" />
+    <androidx.cardview.widget.CardView android:id="@id/settings_frame" android:visibility="gone" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_toLeftOf="@id/settings_img" android:layout_centerVertical="true" android:layout_toStartOf="@id/settings_img" app:cardBackgroundColor="@color/background" app:cardCornerRadius="16.0dp" />
+</RelativeLayout>

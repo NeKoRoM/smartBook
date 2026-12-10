@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardBackgroundColor="@color/dialog_background" app:contentPaddingBottom="16.0dp" app:contentPaddingLeft="16.0dp" app:contentPaddingRight="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="18.0sp" android:gravity="center" android:id="@id/feedback_title" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/feedback_dialog" style="@style/text_view" />
+        <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" style="@style/Widget.Design.TextInputLayout">
+            <com.google.android.material.textfield.TextInputEditText android:textSize="15.0sp" android:id="@id/feedback_edit_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/message_for_developer" android:minLines="3" android:inputType="textMultiLine" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout android:orientation="vertical" android:id="@id/feedback_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" style="@style/Widget.Design.TextInputLayout">
+            <com.google.android.material.textfield.TextInputEditText android:textSize="15.0sp" android:id="@id/email" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/email_for_response" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <CheckBox android:enabled="false" android:id="@id/anonymously" android:layout_width="match_parent" android:layout_height="wrap_content" android:checked="true" android:text="@string/anonymously" style="@style/text_view" />
+        <Button android:enabled="false" android:id="@id/send" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/send" style="@style/blue_button" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

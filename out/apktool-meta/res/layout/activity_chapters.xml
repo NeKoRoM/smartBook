@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/root" android:background="@color/background" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/appbar" android:layout_width="match_parent" android:layout_height="wrap_content" app:elevation="0.0dp">
+        <View style="@style/line0_5" />
+        <androidx.appcompat.widget.Toolbar android:theme="@style/Toolbar" android:id="@id/toolbar" android:background="@color/background" android:layout_width="match_parent" android:layout_height="@dimen/toolbar_height" app:menu="@menu/chapters" app:navigationIcon="@drawable/ic_back" app:title="@string/chapters" />
+        <View style="@style/line0_5" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <Button android:textSize="@dimen/medium_text_size" android:id="@id/chapters_offline" android:layout_marginLeft="16.0dp" android:layout_marginTop="12.0dp" android:layout_marginRight="16.0dp" android:layout_marginBottom="12.0dp" android:text="@string/offline_translation" android:layout_below="@id/appbar" android:drawableStart="@drawable/ic_offline_dictionary" app:drawableStartCompat="@drawable/ic_offline_dictionary" style="@style/empty_button" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/chapters_list" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_above="@id/chapters_footer" android:layout_below="@id/chapters_offline" />
+    <androidx.cardview.widget.CardView android:layout_gravity="center" android:id="@id/chapters_footer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginRight="16.0dp" android:layout_marginBottom="8.0dp" android:layout_alignParentBottom="true" app:cardCornerRadius="6.0dp" style="@style/clickable_card_view">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textColor="@color/theme_color" android:gravity="center" android:id="@id/chapters_time" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toLeftOf="@id/chapters_percent" android:layout_toRightOf="@id/chapters_statistics" android:layout_centerVertical="true" android:layout_toStartOf="@id/chapters_percent" android:layout_toEndOf="@id/chapters_statistics" style="@style/medium_text_style" />
+            <TextView android:textColor="@color/theme_color" android:gravity="center" android:id="@id/chapters_percent" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" style="@style/medium_text_style" />
+            <ImageView android:gravity="center" android:id="@id/chapters_statistics" android:padding="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" app:srcCompat="@drawable/ic_leader_board" style="@style/medium_text_style" />
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+</RelativeLayout>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="bottom" android:id="@id/reader_bottom_translation_layout" android:background="@color/background" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/reader_translation_body" android:paddingLeft="16.0dp" android:paddingTop="8.0dp" android:paddingRight="16.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/reader_translation_peek_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:id="@id/reader_add_word_bottom_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <FrameLayout android:id="@id/translation_layout_left_button_layout" android:layout_width="@dimen/translation_layout_buttons_size" android:layout_height="@dimen/translation_layout_buttons_size" android:layout_centerVertical="true">
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/translation_layout_left_button" android:padding="@dimen/translation_layout_buttons_padding" android:layout_width="match_parent" android:layout_height="match_parent" />
+                    <ProgressBar android:layout_gravity="center" android:id="@id/translation_layout_left_progress" android:padding="@dimen/translation_layout_buttons_padding" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:progress="1" />
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/translation_layout_left_translator" android:padding="8.0dp" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:alpha="0.3" />
+                </FrameLayout>
+                <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/reader_add_word_center_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toLeftOf="@id/translation_layout_right_button_layout" android:layout_toRightOf="@id/translation_layout_left_button_layout" android:layout_centerVertical="true" android:layout_toStartOf="@id/translation_layout_right_button_layout" android:layout_toEndOf="@id/translation_layout_left_button_layout">
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/anti_background" android:ellipsize="marquee" android:gravity="center_horizontal" android:id="@id/reader_word_label" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_marginBottom="0.0dp" android:maxLines="2" android:textIsSelectable="true" style="@style/medium_text_style" />
+                    <TextView android:textSize="@dimen/small_text_size" android:textColor="@color/strong_gray" android:ellipsize="marquee" android:gravity="center_horizontal" android:id="@id/reader_transcription" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:singleLine="true" android:textIsSelectable="true" />
+                </LinearLayout>
+                <FrameLayout android:id="@id/translation_layout_right_button_layout" android:layout_width="@dimen/translation_layout_buttons_size" android:layout_height="@dimen/translation_layout_buttons_size" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true">
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/translation_layout_right_button" android:padding="@dimen/translation_layout_buttons_padding" android:layout_width="match_parent" android:layout_height="match_parent" />
+                    <ProgressBar android:layout_gravity="center" android:id="@id/translation_layout_right_progress" android:padding="@dimen/translation_layout_buttons_padding" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:progress="1" />
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/translation_layout_right_translator" android:padding="8.0dp" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:alpha="0.3" />
+                </FrameLayout>
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/reader_translation_line_bottom_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp">
+                <View android:layout_width="match_parent" android:layout_marginLeft="3.0dp" android:layout_marginRight="3.0dp" android:layout_centerVertical="true" style="@style/line0_5" />
+                <include layout="@layout/view_gen" />
+            </RelativeLayout>
+        </LinearLayout>
+        <TextView android:id="@id/reader_translation_label" android:layout_width="match_parent" android:layout_marginTop="4.0dp" android:textIsSelectable="true" style="@style/small_text_style" />
+        <androidx.fragment.app.FragmentContainerView android:id="@id/translation_layout_fragment" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="16.0dp" />
+        <LinearLayout android:orientation="vertical" android:id="@id/activity_translation_footer" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="54.0dp">
+            <TextView android:textColor="@color/gray_text_color" android:id="@id/translators_hint" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/very_small_text_style" />
+            <androidx.recyclerview.widget.RecyclerView android:layout_gravity="center" android:id="@id/activity_translation_translators" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+    <FrameLayout android:id="@id/reader_translation_border" android:background="@drawable/shape_translation_layout_border" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="-24.0dp" />
+    <View android:layout_gravity="center|top" android:id="@id/handle" android:background="@drawable/shape_dialog_handle" android:visibility="gone" android:layout_width="64.0dp" android:layout_height="2.0dp" android:layout_marginTop="6.0dp" />
+</FrameLayout>

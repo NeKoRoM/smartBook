@@ -1,0 +1,143 @@
+package androidx.core.content.res;
+
+/* JADX INFO: loaded from: classes14.dex */
+final class ViewingConditions {
+
+    /* JADX INFO: renamed from: k */
+    static final ViewingConditions f35434k = m27051k(CamUtils.f35403c, (float) ((((double) CamUtils.m26960h(50.0f)) * 63.66197723675813d) / 100.0d), 50.0f, 2.0f, false);
+
+    /* JADX INFO: renamed from: a */
+    private final float f35435a;
+
+    /* JADX INFO: renamed from: b */
+    private final float f35436b;
+
+    /* JADX INFO: renamed from: c */
+    private final float f35437c;
+
+    /* JADX INFO: renamed from: d */
+    private final float f35438d;
+
+    /* JADX INFO: renamed from: e */
+    private final float f35439e;
+
+    /* JADX INFO: renamed from: f */
+    private final float f35440f;
+
+    /* JADX INFO: renamed from: g */
+    private final float[] f35441g;
+
+    /* JADX INFO: renamed from: h */
+    private final float f35442h;
+
+    /* JADX INFO: renamed from: i */
+    private final float f35443i;
+
+    /* JADX INFO: renamed from: j */
+    private final float f35444j;
+
+    private ViewingConditions(float f3, float f4, float f5, float f6, float f7, float f8, float[] fArr, float f9, float f10, float f11) {
+        this.f35440f = f3;
+        this.f35435a = f4;
+        this.f35436b = f5;
+        this.f35437c = f6;
+        this.f35438d = f7;
+        this.f35439e = f8;
+        this.f35441g = fArr;
+        this.f35442h = f9;
+        this.f35443i = f10;
+        this.f35444j = f11;
+    }
+
+    /* JADX INFO: renamed from: k */
+    static ViewingConditions m27051k(float[] fArr, float f3, float f4, float f5, boolean z2) {
+        float[][] fArr2 = CamUtils.f35401a;
+        float f6 = fArr[0];
+        float[] fArr3 = fArr2[0];
+        float f7 = fArr3[0] * f6;
+        float f8 = fArr[1];
+        float f9 = f7 + (fArr3[1] * f8);
+        float f10 = fArr[2];
+        float f11 = f9 + (fArr3[2] * f10);
+        float[] fArr4 = fArr2[1];
+        float f12 = (fArr4[0] * f6) + (fArr4[1] * f8) + (fArr4[2] * f10);
+        float[] fArr5 = fArr2[2];
+        float f13 = (f6 * fArr5[0]) + (f8 * fArr5[1]) + (f10 * fArr5[2]);
+        float f14 = (f5 / 10.0f) + 0.8f;
+        float fM26956d = ((double) f14) >= 0.9d ? CamUtils.m26956d(0.59f, 0.69f, (f14 - 0.9f) * 10.0f) : CamUtils.m26956d(0.525f, 0.59f, (f14 - 0.8f) * 10.0f);
+        float fExp = z2 ? 1.0f : (1.0f - (((float) Math.exp(((-f3) - 42.0f) / 92.0f)) * 0.2777778f)) * f14;
+        double d3 = fExp;
+        if (d3 > 1.0d) {
+            fExp = 1.0f;
+        } else if (d3 < 0.0d) {
+            fExp = 0.0f;
+        }
+        float[] fArr6 = {(((100.0f / f11) * fExp) + 1.0f) - fExp, (((100.0f / f12) * fExp) + 1.0f) - fExp, (((100.0f / f13) * fExp) + 1.0f) - fExp};
+        float f15 = 1.0f / ((5.0f * f3) + 1.0f);
+        float f16 = f15 * f15 * f15 * f15;
+        float f17 = 1.0f - f16;
+        float fCbrt = (f16 * f3) + (0.1f * f17 * f17 * ((float) Math.cbrt(((double) f3) * 5.0d)));
+        float fM26960h = CamUtils.m26960h(f4) / fArr[1];
+        double d4 = fM26960h;
+        float fSqrt = ((float) Math.sqrt(d4)) + 1.48f;
+        float fPow = 0.725f / ((float) Math.pow(d4, 0.2d));
+        float[] fArr7 = {(float) Math.pow(((double) ((fArr6[0] * fCbrt) * f11)) / 100.0d, 0.42d), (float) Math.pow(((double) ((fArr6[1] * fCbrt) * f12)) / 100.0d, 0.42d), (float) Math.pow(((double) ((fArr6[2] * fCbrt) * f13)) / 100.0d, 0.42d)};
+        float f18 = fArr7[0];
+        float f19 = (f18 * 400.0f) / (f18 + 27.13f);
+        float f20 = fArr7[1];
+        float f21 = (f20 * 400.0f) / (f20 + 27.13f);
+        float f22 = fArr7[2];
+        float[] fArr8 = {f19, f21, (400.0f * f22) / (f22 + 27.13f)};
+        return new ViewingConditions(fM26960h, ((fArr8[0] * 2.0f) + fArr8[1] + (fArr8[2] * 0.05f)) * fPow, fPow, fPow, fM26956d, f14, fArr6, fCbrt, (float) Math.pow(fCbrt, 0.25d), fSqrt);
+    }
+
+    /* JADX INFO: renamed from: a */
+    float m27052a() {
+        return this.f35435a;
+    }
+
+    /* JADX INFO: renamed from: b */
+    float m27053b() {
+        return this.f35438d;
+    }
+
+    /* JADX INFO: renamed from: c */
+    float m27054c() {
+        return this.f35442h;
+    }
+
+    /* JADX INFO: renamed from: d */
+    float m27055d() {
+        return this.f35443i;
+    }
+
+    /* JADX INFO: renamed from: e */
+    float m27056e() {
+        return this.f35440f;
+    }
+
+    /* JADX INFO: renamed from: f */
+    float m27057f() {
+        return this.f35436b;
+    }
+
+    /* JADX INFO: renamed from: g */
+    float m27058g() {
+        return this.f35439e;
+    }
+
+    /* JADX INFO: renamed from: h */
+    float m27059h() {
+        return this.f35437c;
+    }
+
+    /* JADX INFO: renamed from: i */
+    float[] m27060i() {
+        return this.f35441g;
+    }
+
+    /* JADX INFO: renamed from: j */
+    float m27061j() {
+        return this.f35444j;
+    }
+}

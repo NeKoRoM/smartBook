@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="24.0sp" android:textColor="@color/strong_gray_text_color" android:layout_gravity="center_vertical" android:paddingLeft="8.0dp" android:paddingRight="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="#" app:layout_constraintBottom_toBottomOf="@id/edit" app:layout_constraintStart_toStartOf="@id/edit" app:layout_constraintTop_toTopOf="@id/edit" />
+    <EditText android:textSize="24.0sp" android:textColor="@color/strong_gray_text_color" android:gravity="center" android:id="@id/edit" android:paddingLeft="32.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:ems="6" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" style="@style/edit_text" />
+</androidx.constraintlayout.widget.ConstraintLayout>

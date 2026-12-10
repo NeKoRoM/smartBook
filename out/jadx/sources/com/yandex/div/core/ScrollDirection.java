@@ -1,0 +1,5 @@
+package com.yandex.div.core;
+
+/* JADX INFO: loaded from: classes11.dex */
+public @interface ScrollDirection {
+}

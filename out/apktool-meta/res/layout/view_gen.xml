@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="6.0dp" android:layout_toRightOf="@id/reader_transcription" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_toEndOf="@id/reader_transcription" android:layout_alignParentEnd="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/gen_f" android:background="@drawable/shape_gen_female" android:visibility="gone" android:layout_width="6.0dp" android:layout_height="6.0dp" />
+    <View android:id="@id/gen_n" android:background="@drawable/shape_gen_neutral" android:visibility="gone" android:layout_width="6.0dp" android:layout_height="6.0dp" />
+    <View android:id="@id/gen_m" android:background="@drawable/shape_gen_male" android:visibility="gone" android:layout_width="6.0dp" android:layout_height="6.0dp" />
+</LinearLayout>

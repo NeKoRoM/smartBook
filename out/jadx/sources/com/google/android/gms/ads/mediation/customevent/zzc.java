@@ -1,0 +1,65 @@
+package com.google.android.gms.ads.mediation.customevent;
+
+import androidx.annotation.VisibleForTesting;
+import com.google.android.gms.ads.AdError;
+import com.google.android.gms.ads.internal.util.client.zzm;
+import com.google.android.gms.ads.mediation.MediationNativeListener;
+import com.google.android.gms.ads.mediation.UnifiedNativeAdMapper;
+
+/* JADX INFO: loaded from: classes11.dex */
+@VisibleForTesting
+final class zzc implements CustomEventNativeListener {
+    private final CustomEventAdapter zza;
+    private final MediationNativeListener zzb;
+
+    public zzc(CustomEventAdapter customEventAdapter, MediationNativeListener mediationNativeListener) {
+        this.zza = customEventAdapter;
+        this.zzb = mediationNativeListener;
+    }
+
+    @Override // com.google.android.gms.ads.mediation.customevent.CustomEventListener
+    public final void onAdClicked() {
+        zzm.zze("Custom event adapter called onAdClicked.");
+        this.zzb.onAdClicked(this.zza);
+    }
+
+    @Override // com.google.android.gms.ads.mediation.customevent.CustomEventListener
+    public final void onAdClosed() {
+        zzm.zze("Custom event adapter called onAdClosed.");
+        this.zzb.onAdClosed(this.zza);
+    }
+
+    @Override // com.google.android.gms.ads.mediation.customevent.CustomEventListener
+    public final void onAdFailedToLoad(int i3) {
+        zzm.zze("Custom event adapter called onAdFailedToLoad.");
+        this.zzb.onAdFailedToLoad(this.zza, i3);
+    }
+
+    @Override // com.google.android.gms.ads.mediation.customevent.CustomEventListener
+    public final void onAdFailedToLoad(AdError adError) {
+        zzm.zze("Custom event adapter called onAdFailedToLoad.");
+        this.zzb.onAdFailedToLoad(this.zza, adError);
+    }
+
+    @Override // com.google.android.gms.ads.mediation.customevent.CustomEventNativeListener
+    public final void onAdImpression() {
+        zzm.zze("Custom event adapter called onAdImpression.");
+        this.zzb.onAdImpression(this.zza);
+    }
+
+    @Override // com.google.android.gms.ads.mediation.customevent.CustomEventListener
+    public final void onAdLeftApplication() {
+        zzm.zze("Custom event adapter called onAdLeftApplication.");
+        this.zzb.onAdLeftApplication(this.zza);
+    }
+
+    @Override // com.google.android.gms.ads.mediation.customevent.CustomEventNativeListener
+    public final void onAdLoaded(UnifiedNativeAdMapper unifiedNativeAdMapper) {
+    }
+
+    @Override // com.google.android.gms.ads.mediation.customevent.CustomEventListener
+    public final void onAdOpened() {
+        zzm.zze("Custom event adapter called onAdOpened.");
+        this.zzb.onAdOpened(this.zza);
+    }
+}

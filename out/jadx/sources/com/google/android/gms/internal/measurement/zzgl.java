@@ -1,0 +1,30 @@
+package com.google.android.gms.internal.measurement;
+
+import androidx.annotation.GuardedBy;
+import androidx.annotation.Nullable;
+
+/* JADX INFO: loaded from: classes2.dex */
+public final class zzgl {
+
+    @Nullable
+    @GuardedBy
+    private static zzgk zza;
+
+    public static synchronized zzgk zza() {
+        try {
+            if (zza == null) {
+                zza(new zzgn());
+            }
+        } catch (Throwable th) {
+            throw th;
+        }
+        return zza;
+    }
+
+    private static synchronized void zza(zzgk zzgkVar) {
+        if (zza != null) {
+            throw new IllegalStateException("init() already called");
+        }
+        zza = zzgkVar;
+    }
+}

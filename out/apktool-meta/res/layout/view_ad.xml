@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/adView" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:ads="http://schemas.android.com/apk/res-auto">
+    <com.yandex.mobile.ads.banner.BannerAdView android:layout_gravity="center" android:id="@id/yandex" android:layout_width="match_parent" android:layout_height="0.0dp" />
+    <com.google.android.gms.ads.AdView android:layout_gravity="center" android:id="@id/google" android:layout_width="match_parent" android:layout_height="0.0dp" ads:adSize="BANNER" ads:adUnitId="@string/admob_banner_id" />
+    <FrameLayout android:layout_gravity="center" android:id="@id/ironsource" android:layout_width="wrap_content" android:layout_height="0.0dp" />
+</FrameLayout>
