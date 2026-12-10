@@ -1,0 +1,13 @@
+[package]
+name = "smartbook-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+core-app = { path = "../core-app" }
+core-model = { path = "../core-model" }
+core-storage = { path = "../core-storage" }
+core-translation = { path = "../core-translation" }
+reqwest = { workspace = true }
+tokio = { workspace = true }

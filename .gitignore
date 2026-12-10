@@ -1,0 +1,22 @@
+# OS & editor files
+.DS_Store
+*.swp
+*.swo
+.idea/
+*.iml
+__pycache__/
+*.pyc
+
+# Large binaries & decompiled output
+*.apk
+out/
+
+# Rust build artifacts
+smartbook-rs/target/
+
+# Android / Gradle build artifacts
+smartbook-rs/android-app/.gradle/
+smartbook-rs/android-app/.kotlin/
+smartbook-rs/android-app/build/
+smartbook-rs/android-app/app/build/
+smartbook-rs/android-app/local.properties
